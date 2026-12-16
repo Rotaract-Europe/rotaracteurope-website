@@ -1,14 +1,555 @@
 {
-  "fetchedAt": "2026-10-19T17:22:06.374Z",
+  "fetchedAt": "2026-12-16T19:05:54.034Z",
   "source": "https://spc.rotary.org/apiNew/Search",
   "countryCount": 47,
-  "projectCount": 1128,
+  "projectCount": 1131,
   "cappedCountries": [
     "Italy",
     "Turkey"
   ],
   "errors": [],
   "projects": [
+    {
+      "id": "fa77065f-c44c-48e5-b37d-b7111738c6b2",
+      "title": "When Children Smile, the World Smiles 2",
+      "summary": "An inclusive day bringing children together through friendship, joy, and shared experiences.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-11",
+      "imageUrl": "https://spc.rotary.org/azureImages/1797164008411NjhjM2QwY2ItODg5My00ZDY4LTlkMmUtMDNmMjhjOTllZjkx0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=fa77065f-c44c-48e5-b37d-b7111738c6b2",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "8e5eea3b-8e61-4cb6-8452-4a6cb10a8106",
+      "title": "Books on One Route Project",
+      "summary": "Books on One Route Project",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-08",
+      "imageUrl": "https://spc.rotary.org/azureImages/1796814876113NjM3NmFjYTctNmZlMC00Y2QxLWFlMjItZTk5M2EwYjI4YmNk3.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=8e5eea3b-8e61-4cb6-8452-4a6cb10a8106",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "0b8228c8-7a75-423d-af8d-a8a9231fcca6",
+      "title": "OLTRE LO SPECCHIO",
+      "summary": "Serata artistica di sensibilizzazione per azioni dedicate alla salute ed alla comunità",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-03",
+      "imageUrl": "https://spc.rotary.org/azureImages/1796420536253MzU0NGI5MDUtMTVlNC00NDAwLWJiZjEtNzllZjY0OWIzZmMx0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=0b8228c8-7a75-423d-af8d-a8a9231fcca6",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "13271007-8b4c-46b6-afac-8e594bc0996f",
+      "title": "Un regalo per sorridere",
+      "summary": "Raccogliere giocattoli da donare a Natale ai bambini in difficoltà del territorio",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-11-25",
+      "endDate": null,
+      "imageUrl": null,
+      "spcUrl": "https://spc.rotary.org/project?guid=13271007-8b4c-46b6-afac-8e594bc0996f",
+      "partnerTypes": [
+        "Other",
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "83d31e85-430e-4b06-be59-a05d3fbce584",
+      "title": "Handi'Chiens 2026",
+      "summary": "Nous soutenons l'action portée par les Rotaracts de France en faveur des chiens d'assistance",
+      "country": "France",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-11-24",
+      "endDate": null,
+      "imageUrl": "https://spc.rotary.org/azureImages/1795618898269NGMwYmFhNzktYjc3Mi00Mjc3LWI1NWYtNzczYThhNTBkYjEz0.png",
+      "spcUrl": "https://spc.rotary.org/project?guid=83d31e85-430e-4b06-be59-a05d3fbce584",
+      "partnerTypes": [
+        "Other",
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "c1c84d67-1b51-46c5-a436-d4089c6506fc",
+      "title": "Regaliamo un sorriso",
+      "summary": "Banchetto con peluche, libri e giocattoli omaggio per bambini",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-11-21",
+      "endDate": "2026-11-21",
+      "imageUrl": "https://spc.rotary.org/azureImages/1796225496120YzdhNTViZDAtNjc5OC00YmFhLWJmZDktODg2ZjhlYWZjODg56.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=c1c84d67-1b51-46c5-a436-d4089c6506fc",
+      "partnerTypes": [
+        "Interact Club",
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "c9453ebe-d8cb-4105-875a-b13404e0ebc6",
+      "title": "LÖSEV Mandarin Harvest Volunteer Project",
+      "summary": "Izmir Rotary and Rotaract volunteers harvested mandarins at LOSEV to support cancer patients.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-11-15",
+      "endDate": "2026-11-15",
+      "imageUrl": "https://spc.rotary.org/azureImages/1796729746800ZDRlMjhlYzUtYTUwMS00NjlkLTgyNzYtNDY2NzIwMWUyMDU01.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=c9453ebe-d8cb-4105-875a-b13404e0ebc6",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "852ee376-14f3-4a8b-b473-4f9746a899a2",
+      "title": "Make Room for Miracles",
+      "summary": "Supporting premature babies and families through awareness, care, and lasting hospital partnerships.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-11-15",
+      "endDate": "2026-11-16",
+      "imageUrl": "https://spc.rotary.org/azureImages/1795343406656ODc2ODkyYzMtOTZhZC00OTE1LWJkZDgtYzhiMjQzYWQ0OWMw0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=852ee376-14f3-4a8b-b473-4f9746a899a2",
+      "partnerTypes": [
+        "Government entity",
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "ee6c8d49-82f4-40e7-be35-8fc5df637912",
+      "title": "Diyabetini Bil (Know Your Diabetes)",
+      "summary": "Raising diabetes awareness through blood glucose checks and accessible educational resources.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-11-14",
+      "endDate": "2026-11-14",
+      "imageUrl": "https://spc.rotary.org/azureImages/1794837019044OWE1ZjlkYjQtMzJiZC00ODA2LTg3YzUtZDEyZTFhYWRkYmM40.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=ee6c8d49-82f4-40e7-be35-8fc5df637912",
+      "partnerTypes": [
+        "NonGovernmentalOrganization",
+        "Other",
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "e0c2d283-5f03-4584-a5c4-0a27c4058f33",
+      "title": "UN DONO PER LA VITA",
+      "summary": "Il progetto sensibilizza la collettività sulla donazione degli organi attraverso incontri ed eventi.",
+      "country": "Italy",
+      "city": null,
+      "status": "Club Actions",
+      "startDate": "2026-11-14",
+      "endDate": null,
+      "imageUrl": null,
+      "spcUrl": "https://spc.rotary.org/project?guid=e0c2d283-5f03-4584-a5c4-0a27c4058f33",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "76ab1b94-ad78-4391-b39e-0328c0158333",
+      "title": "1st Mersin Child Health Summit",
+      "summary": "Raising awareness of early childhood development, child health, and early intervention.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-11-11",
+      "endDate": "2026-11-11",
+      "imageUrl": "https://spc.rotary.org/azureImages/1794403923743NjhjM2QwY2ItODg5My00ZDY4LTlkMmUtMDNmMjhjOTllZjkx2.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=76ab1b94-ad78-4391-b39e-0328c0158333",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "51a88379-a50f-4c43-83f6-6054704403ac",
+      "title": "COMEMORATING ATATURK AT ANSIZCA VILLAGE SCHOOL",
+      "summary": "We organized a comemoration of Atatürk's passing at the Village Primary School of Ansızca",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-11-10",
+      "endDate": "2026-11-10",
+      "imageUrl": "https://spc.rotary.org/azureImages/1796740867158NWFkYTYwYTAtNWU4My00OGFlLWI5NjEtMTNjMjA2YjMwOGY40.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=51a88379-a50f-4c43-83f6-6054704403ac",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "56939f92-df40-4804-9c14-01d8249b9f20",
+      "title": "Barış Ekiyoruz (Planting Peace)",
+      "summary": "We planted olive saplings with children at Adana ZİÇEV to promote peace and environmental awareness.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-07",
+      "imageUrl": "https://spc.rotary.org/azureImages/1794216821864OWE1ZjlkYjQtMzJiZC00ODA2LTg3YzUtZDEyZTFhYWRkYmM40.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=56939f92-df40-4804-9c14-01d8249b9f20",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "5de85141-253a-4da5-af0f-8d1f798c85aa",
+      "title": "Kindness Knows No Borders",
+      "summary": "We helped war-affected Crimean Turkish families get ready for winter with a clothing shopping day.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-07",
+      "imageUrl": "https://spc.rotary.org/azureImages/1795460897210OWE1MzZkZWMtZTE4Ni00YzAzLTk4MjUtOTlmZDU2NDJlNDk30.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=5de85141-253a-4da5-af0f-8d1f798c85aa",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "e7dbc44f-9690-4276-85a8-36876df7df3c",
+      "title": "Little Hands, Big Talents",
+      "summary": "Empowering Children through creativity, talent development, and Self - expression",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-07",
+      "imageUrl": "https://spc.rotary.org/azureImages/1796293970712MGNjOWQ3OTAtZWFiMS00NWFjLWFiMTYtNDU3YzM1MWE4OWM20.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=e7dbc44f-9690-4276-85a8-36876df7df3c",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "a7ec11ba-b94b-4129-9a17-a648eaf78d85",
+      "title": "CABAERET - SOGGETTI SMARRITI",
+      "summary": "UNA SERATA DI TEATRO E SOLIDARIETA'",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-11-06",
+      "endDate": "2026-11-06",
+      "imageUrl": "https://spc.rotary.org/azureImages/1796680860416NzdjNjk3ZjAtOTVkNS00ODJlLWE1MWQtYWZmMTRlNzM0NjBk0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=a7ec11ba-b94b-4129-9a17-a648eaf78d85",
+      "partnerTypes": [
+        "Other",
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "4e246e5e-43f5-416f-b3fd-986cbb1332d5",
+      "title": "A Place For Me",
+      "summary": "We united parents of autistic children to share challenges under psychiatric supervision.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-11-05",
+      "endDate": null,
+      "imageUrl": "https://spc.rotary.org/azureImages/1795637994107YzBmMjNiNjMtYjE1ZC00YWRlLTlmZmMtYzE2NGExODQ0YzUz0.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=4e246e5e-43f5-416f-b3fd-986cbb1332d5",
+      "partnerTypes": [
+        "Other",
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "ef1c9417-bf4f-46b5-a80e-9b00ce739018",
+      "title": "Cadeaux de Noël pour les hôpitaux",
+      "summary": "Le Rotaract Paris organise cette action que nous supportons.",
+      "country": "France",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-11-03",
+      "endDate": "2026-11-24",
+      "imageUrl": "https://spc.rotary.org/azureImages/1795714384821NGMwYmFhNzktYjc3Mi00Mjc3LWI1NWYtNzczYThhNTBkYjEz0.png",
+      "spcUrl": "https://spc.rotary.org/project?guid=ef1c9417-bf4f-46b5-a80e-9b00ce739018",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "b6ccde1e-9dce-4e1a-a357-4837be9ef8c7",
+      "title": "Turna Robotics and Coding School",
+      "summary": "A free robotics and coding school for earthquake-affected children in Samandağ, Hatay, Türkiye.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-01",
+      "imageUrl": "https://spc.rotary.org/azureImages/1793731086326ZWZiNGI5NGQtMjUwMC00NzBhLWIyOTktOGQzYTA2MDhlZDE42.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=b6ccde1e-9dce-4e1a-a357-4837be9ef8c7",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "87a26746-09a4-4ab9-940c-eb00c01f1037",
+      "title": "Gebe Okulu (Prenatal Education Workshop)",
+      "summary": "We provided expectant mothers with expert-led prenatal education and support kits.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-10-31",
+      "endDate": "2026-10-31",
+      "imageUrl": "https://spc.rotary.org/azureImages/1793616174562OWE1ZjlkYjQtMzJiZC00ODA2LTg3YzUtZDEyZTFhYWRkYmM40.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=87a26746-09a4-4ab9-940c-eb00c01f1037",
+      "partnerTypes": [
+        "Other",
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "3ed383f1-f35a-437d-bcb2-84b0d49c237c",
+      "title": "Meslek Tanıtım Günü (Career Introduction Day)",
+      "summary": "We introduced high school students to various professions to broaden their career awareness.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-10-28",
+      "endDate": "2026-10-28",
+      "imageUrl": "https://spc.rotary.org/azureImages/1793614688674OWE1ZjlkYjQtMzJiZC00ODA2LTg3YzUtZDEyZTFhYWRkYmM40.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=3ed383f1-f35a-437d-bcb2-84b0d49c237c",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "aec2c242-d05c-4c2d-945a-a8c9b6e700a2",
+      "title": "Economic and Community Development Awareness Quiz",
+      "summary": "An interactive quiz to raise awareness of economic and community development.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Club Actions",
+      "startDate": "2026-10-27",
+      "endDate": "2026-11-02",
+      "imageUrl": "https://spc.rotary.org/azureImages/1793615373717OWE1ZjlkYjQtMzJiZC00ODA2LTg3YzUtZDEyZTFhYWRkYmM43.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=aec2c242-d05c-4c2d-945a-a8c9b6e700a2",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "dd694cc2-10a5-4cec-bdc1-0adf882ed008",
+      "title": "PRESEC Unscripted 1.0 – Episode 3",
+      "summary": "An international interview exploring Rotaract experiences, leadership, and club activities.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Club Actions",
+      "startDate": "2026-10-27",
+      "endDate": "2026-10-27",
+      "imageUrl": "https://spc.rotary.org/azureImages/1797198341513MzExNTIzNjctMWI3OC00NzE1LTg5OWEtMDEwYTJkYjBkMmIz0.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=dd694cc2-10a5-4cec-bdc1-0adf882ed008",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "be39ae51-0b93-485c-906b-2e60279c2112",
+      "title": "Poliomielite: le sfide di ieri e di oggi",
+      "summary": "Proiezione del documentario Poliomielite: le sfide di ieri e di oggi",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-10-25",
+      "endDate": "2026-10-25",
+      "imageUrl": "https://spc.rotary.org/azureImages/1796223210949YzdhNTViZDAtNjc5OC00YmFhLWJmZDktODg2ZjhlYWZjODg54.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=be39ae51-0b93-485c-906b-2e60279c2112",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "37693e11-becb-4c95-8d38-32cc8c5d31e7",
+      "title": "Paw Friends Run for Polio",
+      "summary": "A community awareness event organized in collaboration with the Rotary Club of Çiğli on World Polio",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-10-24",
+      "endDate": "2026-10-24",
+      "imageUrl": "https://spc.rotary.org/azureImages/1797192346620MzExNTIzNjctMWI3OC00NzE1LTg5OWEtMDEwYTJkYjBkMmIz0.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=37693e11-becb-4c95-8d38-32cc8c5d31e7",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "6b288ad1-dfde-471c-8fe2-77605b5a9876",
+      "title": "Dia Mundial da Erradicação da Pólio",
+      "summary": "Campanha de informação e angariação de fundos",
+      "country": "Portugal",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-10-23",
+      "endDate": "2026-10-25",
+      "imageUrl": "https://spc.rotary.org/azureImages/1793802019755NTZmYzYxYTUtMDEyOS00OTdiLWJhYzUtODRlZDdlMzcyN2Fl0.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=6b288ad1-dfde-471c-8fe2-77605b5a9876",
+      "partnerTypes": [
+        "Interact Club",
+        "Other",
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "959d9a1e-d332-4050-a5c8-58fa990b79d2",
+      "title": "osteoporosi prevenzione e cura",
+      "summary": "osteoporosi un problema diffuso da non sottovalutare",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-10-18",
+      "endDate": null,
+      "imageUrl": "https://spc.rotary.org/azureImages/1793129370217NjU1NTU5MTYtNWNlZC00Y2VkLWJiM2ItNGM3MWRmYWZjODA10.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=959d9a1e-d332-4050-a5c8-58fa990b79d2",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "64870e2d-970c-4eba-a741-8add79e50a11",
+      "title": "Polio Awareness: End Polio Event",
+      "summary": "120 Raising awareness about polio and vaccination through music, dance, visuals, and informative br",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-10-18",
+      "endDate": "2026-10-18",
+      "imageUrl": "https://spc.rotary.org/azureImages/1793284768315NjgyZTA2MjQtOGM3YS00NzlhLTljYzItNDQ0YWYyMDM2ZGU10.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=64870e2d-970c-4eba-a741-8add79e50a11",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "ae2e0f3d-aa22-46aa-8efa-327f3fe4af5b",
+      "title": "TULIPOLIO",
+      "summary": "TuliPOLIO, conclusa la II edizione TRAPANI.",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-10-17",
+      "endDate": "2026-10-25",
+      "imageUrl": "https://spc.rotary.org/azureImages/1793204219835MTNiNTc2M2UtMzE0Zi00YjdjLWE4YWYtMjBjNzM3ODA4MWI50.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=ae2e0f3d-aa22-46aa-8efa-327f3fe4af5b",
+      "partnerTypes": [
+        "Interact Club",
+        "NonGovernmentalOrganization",
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "680bc336-2fd1-4a3c-94d1-04498b6c9290",
+      "title": "Taste Around the World",
+      "summary": "Promoting cultural exchange and international friendship through traditional Turkish cuisine.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Club Actions",
+      "startDate": "2026-10-16",
+      "endDate": "2026-10-16",
+      "imageUrl": "https://spc.rotary.org/azureImages/1797193677755MzExNTIzNjctMWI3OC00NzE1LTg5OWEtMDEwYTJkYjBkMmIz0.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=680bc336-2fd1-4a3c-94d1-04498b6c9290",
+      "partnerTypes": [
+        "Other",
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "9dbb39d1-ce22-43bd-8e37-10f96f565b89",
+      "title": "Raccolta fondi per fondo Polio Plus",
+      "summary": "Caffè sospeso in collaborazione con Rotaract Sassari",
+      "country": "Italy",
+      "city": null,
+      "status": "Club Actions",
+      "startDate": "2026-10-15",
+      "endDate": "2026-10-24",
+      "imageUrl": "https://spc.rotary.org/azureImages/1792917961258MWI2MjMxODctYWY2MC00ZTkyLTk3NWQtZmY3NjI5NzM3N2Fl0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=9dbb39d1-ce22-43bd-8e37-10f96f565b89",
+      "partnerTypes": [
+        "Other",
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "6db8b7d0-2306-4a47-a9dc-88caffe7b338",
+      "title": "Kalbe Dokunan Notalar-Huzurevi",
+      "summary": "Yaşlılar ile müzik yapmak ve vakit geçirmek.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-10-12",
+      "endDate": "2026-10-12",
+      "imageUrl": "https://spc.rotary.org/azureImages/1795726887719YmVmMmQ4YzgtMTQ0NC00YmNkLTg4MDktMTY4OGM0MTQxMjk00.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=6db8b7d0-2306-4a47-a9dc-88caffe7b338",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "1387347f-55a5-4bc5-a991-e8bbed2a6736",
+      "title": "Paws of Hope - Cankapati",
+      "summary": "Improving animal welfare through food donations, deworming support, and shelter renovation.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-10-11",
+      "endDate": "2026-10-11",
+      "imageUrl": "https://spc.rotary.org/azureImages/1796295862939MGNjOWQ3OTAtZWFiMS00NWFjLWFiMTYtNDU3YzM1MWE4OWM20.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=1387347f-55a5-4bc5-a991-e8bbed2a6736",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "107de422-5d66-4ca5-bbe7-adcd4c1f616b",
+      "title": "Women Farmers Day Festival",
+      "summary": "A festival supporting women farmers through education, cooperation, visibility, and market access.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-10-11",
+      "endDate": "2026-10-11",
+      "imageUrl": "https://spc.rotary.org/azureImages/1793911307029NjMzNDc2MmQtOGJhMi00YjcwLWE2ZTUtODg1YWZiNzFjZTQ40.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=107de422-5d66-4ca5-bbe7-adcd4c1f616b",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
     {
       "id": "cf2b42c4-bc01-47dd-8a10-4c57159b2409",
       "title": "Kariyer Günü (Career Day)",
@@ -27,6 +568,37 @@
       ]
     },
     {
+      "id": "38a4e7c7-9ab8-40ed-837e-8e48995e8235",
+      "title": "AlimentiAMO il futuro di Gambo",
+      "summary": "Raccolta di prodotti multivitaminici per la comunità etiope di Gambo",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-10-09",
+      "endDate": "2026-10-09",
+      "imageUrl": "https://spc.rotary.org/azureImages/1796223837166YzdhNTViZDAtNjc5OC00YmFhLWJmZDktODg2ZjhlYWZjODg50.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=38a4e7c7-9ab8-40ed-837e-8e48995e8235",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "032e5474-332f-4163-b922-a8227a616b73",
+      "title": "INSIEME PER FAR BENE: GIORNATA COLLETTA ALIMENTARE",
+      "summary": "I Soci di Rotary, Rotaract, Interact e Inner Wheel insieme per la colletta alimentare",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-10-08",
+      "endDate": "2026-11-14",
+      "imageUrl": "https://spc.rotary.org/azureImages/1795013221518NjM5OTk4Y2MtMWY2Yi00ZThhLWE2YWQtMWFkN2VhMGRkZDEw0.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=032e5474-332f-4163-b922-a8227a616b73",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
       "id": "a0bcf232-b952-46b2-8f06-be96c3761a0e",
       "title": "In cucina con il Roma Sud",
       "summary": "promuove l’inclusione sociale e culturale di donne in condizioni di fragilità — italiane e migranti",
@@ -35,7 +607,7 @@
       "status": "Service Activities",
       "startDate": "2026-10-06",
       "endDate": null,
-      "imageUrl": null,
+      "imageUrl": "https://spc.rotary.org/azureImages/1792489873920NWNhMTRlZGUtNjJmOC00MTZmLTk0MGMtY2ZlZTcyNmIzZTdl0.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=a0bcf232-b952-46b2-8f06-be96c3761a0e",
       "partnerTypes": [
         "Rotaract Club",
@@ -76,6 +648,21 @@
       ]
     },
     {
+      "id": "7002c873-e9bf-45c6-93b7-edf195696c74",
+      "title": "Unite For Paws",
+      "summary": "Joint project: Ankara and First Coast Rotaract Clubs visit animal shelters on World Animal Day.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-10-04",
+      "endDate": "2026-10-04",
+      "imageUrl": "https://spc.rotary.org/azureImages/1793730559102ZWZiNGI5NGQtMjUwMC00NzBhLWIyOTktOGQzYTA2MDhlZDE40.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=7002c873-e9bf-45c6-93b7-edf195696c74",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
       "id": "0ddee93f-959b-4f06-8e11-16ed73a110ac",
       "title": "SETU – Mega Letterhead Cultural Exchange",
       "summary": "An international online exchange where Rotaract clubs shared their cities and cultures.",
@@ -88,6 +675,23 @@
       "spcUrl": "https://spc.rotary.org/project?guid=0ddee93f-959b-4f06-8e11-16ed73a110ac",
       "partnerTypes": [
         "Rotaract Club"
+      ]
+    },
+    {
+      "id": "6aac2cde-21a8-49a5-93c8-ecb9a19c85f3",
+      "title": "\"Tutti Insieme - Officina Sperone e Roccella\"",
+      "summary": "Donazione di un'aula multimediale a LCU ETS di Palermo, operante nei quartieri Sperone e Roccella",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-10-01",
+      "endDate": null,
+      "imageUrl": null,
+      "spcUrl": "https://spc.rotary.org/project?guid=6aac2cde-21a8-49a5-93c8-ecb9a19c85f3",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club",
+        "Rotary district"
       ]
     },
     {
@@ -158,6 +762,23 @@
       ]
     },
     {
+      "id": "248d73d1-3953-43a0-b832-181df04b0142",
+      "title": "PADOVA CUORE VERDE",
+      "summary": "Progetti per ridurre le isole di calore in città.",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-10-01",
+      "endDate": null,
+      "imageUrl": "https://spc.rotary.org/azureImages/1792473167862YzA4MGIxMWYtOGIxYS00ZGFhLTlkZDAtNDJlOTdhMTllZTEx0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=248d73d1-3953-43a0-b832-181df04b0142",
+      "partnerTypes": [
+        "LocalCommunityGroup",
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
       "id": "a423c1bd-96a6-41df-b06e-e321c393bc9a",
       "title": "Riunione a Caminetto",
       "summary": "Riunioni fra soci per confronti e crescita della formazione",
@@ -170,6 +791,23 @@
       "spcUrl": "https://spc.rotary.org/project?guid=a423c1bd-96a6-41df-b06e-e321c393bc9a",
       "partnerTypes": [
         "Interact Club",
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "e04ef61e-6dbf-40ac-9f28-088e9448824d",
+      "title": "Un Mare per Tutti",
+      "summary": "“Un Mare per Tutti”: 5 sedie J.O.B. per garantire a tutti l’accesso al mare.",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-10-01",
+      "endDate": null,
+      "imageUrl": "https://spc.rotary.org/azureImages/1796053307755YzYzZmJkYzQtNTdiYi00YjI0LTliN2EtZTk3MGM0ZjBjMmI10.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=e04ef61e-6dbf-40ac-9f28-088e9448824d",
+      "partnerTypes": [
+        "Other",
         "Rotaract Club",
         "Rotary Club"
       ]
@@ -206,6 +844,99 @@
       ]
     },
     {
+      "id": "61b4615f-b307-4748-88a0-3f72d5408c72",
+      "title": "Baku Khazar Rotaract Clup Meeting 2",
+      "summary": "Meeting",
+      "country": "Turkey",
+      "city": null,
+      "status": "Club Actions",
+      "startDate": "2026-09-24",
+      "endDate": "2026-09-24",
+      "imageUrl": "https://spc.rotary.org/azureImages/1793305804447NzRkOWM1MTctMTUzOS00MjljLWE4NWUtNzJmN2Y0Y2Q4N2Q40.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=61b4615f-b307-4748-88a0-3f72d5408c72",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "6d383e67-d02a-464c-9f8c-5974f6aaa4e0",
+      "title": "Gran Galà di Solidarietà - Galatea",
+      "summary": "Partecipazione al Gran Galà di solidarietà -Galatea",
+      "country": "Italy",
+      "city": null,
+      "status": "Club Actions",
+      "startDate": "2026-09-24",
+      "endDate": null,
+      "imageUrl": null,
+      "spcUrl": "https://spc.rotary.org/project?guid=6d383e67-d02a-464c-9f8c-5974f6aaa4e0",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "5e7576f6-118f-485e-9de4-6c90d1e43aa8",
+      "title": "Prevenzione delle malattie",
+      "summary": "Prevenzione delle malattie dell’apparato uro genitale Evento Interclub",
+      "country": "Italy",
+      "city": null,
+      "status": "Club Actions",
+      "startDate": "2026-09-23",
+      "endDate": "2026-09-23",
+      "imageUrl": "https://spc.rotary.org/azureImages/1795906327387NzdjNjk3ZjAtOTVkNS00ODJlLWE1MWQtYWZmMTRlNzM0NjBk0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=5e7576f6-118f-485e-9de4-6c90d1e43aa8",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "4682935c-a083-43ad-8ad8-8bd33ea994ab",
+      "title": "Healthy Starts",
+      "summary": "Çekirge Rotaract Club organized “Healthy Beginnings” seminar to raise awareness for mother health",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-09-21",
+      "endDate": "2026-09-21",
+      "imageUrl": "https://spc.rotary.org/azureImages/1795636344655YzBmMjNiNjMtYjE1ZC00YWRlLTlmZmMtYzE2NGExODQ0YzUz2.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=4682935c-a083-43ad-8ad8-8bd33ea994ab",
+      "partnerTypes": [
+        "Other",
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "5eda8a4a-87ef-4fe5-8d91-cd499d825e47",
+      "title": "Our coasts are strong with us",
+      "summary": "Shoreline Cleanup",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-09-20",
+      "endDate": "2026-09-20",
+      "imageUrl": "https://spc.rotary.org/azureImages/1793310984223NzRkOWM1MTctMTUzOS00MjljLWE4NWUtNzJmN2Y0Y2Q4N2Q40.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=5eda8a4a-87ef-4fe5-8d91-cd499d825e47",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "e90269d6-4ae6-4ae3-8d27-b10c6dd14b24",
+      "title": "SUP activity",
+      "summary": "Sup Baddle",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-09-20",
+      "endDate": "2026-09-20",
+      "imageUrl": "https://spc.rotary.org/azureImages/1793309735078NzRkOWM1MTctMTUzOS00MjljLWE4NWUtNzJmN2Y0Y2Q4N2Q40.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=e90269d6-4ae6-4ae3-8d27-b10c6dd14b24",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
       "id": "26ab2645-c272-4d59-be03-f49202afc3a7",
       "title": "Back to School with LÖSEV",
       "summary": "We gathered and packed school supplies and toys for children with leukemia supported by LÖSEV.",
@@ -218,6 +949,23 @@
       "spcUrl": "https://spc.rotary.org/project?guid=26ab2645-c272-4d59-be03-f49202afc3a7",
       "partnerTypes": [
         "Rotaract Club"
+      ]
+    },
+    {
+      "id": "dc4059e6-4931-4248-a5a6-23f2135d39f3",
+      "title": "Serata dell’amicizia rotariana",
+      "summary": "Interclub area Etnea Raccolta fondi a favore della Rotary Foundation",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-09-18",
+      "endDate": "2026-11-18",
+      "imageUrl": "https://spc.rotary.org/azureImages/1795283535691NzdjNjk3ZjAtOTVkNS00ODJlLWE1MWQtYWZmMTRlNzM0NjBk0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=dc4059e6-4931-4248-a5a6-23f2135d39f3",
+      "partnerTypes": [
+        "Other",
+        "Rotaract Club",
+        "Rotary Club"
       ]
     },
     {
@@ -253,6 +1001,70 @@
       ]
     },
     {
+      "id": "2d3ff1ca-8865-42ad-b56b-e5edaaa29023",
+      "title": "Traditional Onkoday Project",
+      "summary": "Providing for the school-related needs of children undergoing cancer treatment.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-09-16",
+      "endDate": "2026-09-16",
+      "imageUrl": "https://spc.rotary.org/azureImages/1795602685751MGNkOTBhYjgtMGNiNS00ZjZjLWI1ZmEtNzhiYjI2OWEwODll4.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=2d3ff1ca-8865-42ad-b56b-e5edaaa29023",
+      "partnerTypes": [
+        "Interact Club",
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "8842aef9-9953-4666-83b3-31013246f832",
+      "title": "Breast Cancer and Women's Health Awareness",
+      "summary": "Raising awareness about breast cancer and women's health through expert-led education and prevention",
+      "country": "Turkey",
+      "city": null,
+      "status": "Club Actions",
+      "startDate": "2026-09-15",
+      "endDate": "2026-09-15",
+      "imageUrl": "https://spc.rotary.org/azureImages/1795342569866ODc2ODkyYzMtOTZhZC00OTE1LWJkZDgtYzhiMjQzYWQ0OWMw0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=8842aef9-9953-4666-83b3-31013246f832",
+      "partnerTypes": [
+        "Other",
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "dbb63510-b307-4da2-bfb7-35a6f0d3558d",
+      "title": "Baku Khazar Rotaract Clup Meeting 1",
+      "summary": "Meeting",
+      "country": "Turkey",
+      "city": null,
+      "status": "Club Actions",
+      "startDate": "2026-09-14",
+      "endDate": "2026-09-14",
+      "imageUrl": "https://spc.rotary.org/azureImages/1793305389937NzRkOWM1MTctMTUzOS00MjljLWE4NWUtNzJmN2Y0Y2Q4N2Q40.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=dbb63510-b307-4da2-bfb7-35a6f0d3558d",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "ae0e5533-5c29-4ec6-89ae-90dde3daa58d",
+      "title": "E-Waste Collection and Recycling Campaign",
+      "summary": "A joint campaign that collected and recycled 754.47 kg of electronic waste in one month.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-09-14",
+      "endDate": "2026-10-14",
+      "imageUrl": "https://spc.rotary.org/azureImages/1793913581721NjMzNDc2MmQtOGJhMi00YjcwLWE2ZTUtODg1YWZiNzFjZTQ40.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=ae0e5533-5c29-4ec6-89ae-90dde3daa58d",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
       "id": "9999f15b-8f21-4c81-8edd-dbbebf07127b",
       "title": "Breath for Nature: Pazar Creek Clean-Up",
       "summary": "We cleaned up Pazar Creek in Kızılcahamam to protect nature and inspire lasting change.",
@@ -263,6 +1075,116 @@
       "endDate": "2026-09-12",
       "imageUrl": "https://spc.rotary.org/azureImages/1789916800798YWI5ZDJjMWMtNTQ3My00ZGI0LWFkNzctN2UxM2M4MjRjZGMz0.jpg",
       "spcUrl": "https://spc.rotary.org/project?guid=9999f15b-8f21-4c81-8edd-dbbebf07127b",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "e64d49cb-0857-4450-9e80-835b093ccd84",
+      "title": "Çocuklar Gülsün Diye",
+      "summary": "“Children Smile” back-to-school festival at Çamlıca Rehabilitation Center with special children",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-09-12",
+      "endDate": "2026-09-12",
+      "imageUrl": "https://spc.rotary.org/azureImages/1795637342950YzBmMjNiNjMtYjE1ZC00YWRlLTlmZmMtYzE2NGExODQ0YzUz0.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=e64d49cb-0857-4450-9e80-835b093ccd84",
+      "partnerTypes": [
+        "Other",
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "54312888-0be1-4266-80d3-065f08448385",
+      "title": "3rd Fall Festival",
+      "summary": "Rotary Public Image and Polio Awareness",
+      "country": "Turkey",
+      "city": null,
+      "status": "Club Actions",
+      "startDate": "2026-09-11",
+      "endDate": "2026-09-12",
+      "imageUrl": "https://spc.rotary.org/azureImages/1792926122169OTFmOGMzYjItY2Q4OC00NTg4LTk0ZmMtNDZjMTJlNjNmM2I20.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=54312888-0be1-4266-80d3-065f08448385",
+      "partnerTypes": [
+        "Other",
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "3f2ae3d2-206a-49da-b16e-32c2aad5e84d",
+      "title": "Back-to-School Supply Kits",
+      "summary": "Traditional \"Back-to-School” project about donating school supply kits to students at the school",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-09-10",
+      "endDate": "2026-09-10",
+      "imageUrl": "https://spc.rotary.org/azureImages/1792531078229MzVkMWY4YjUtMTU1OC00MDNmLTllMmUtNWZmNTgzZGY2NTVh0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=3f2ae3d2-206a-49da-b16e-32c2aad5e84d",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "74253cae-09ed-48bf-ba02-1edec2b42c99",
+      "title": "“Side by Side, Safely”",
+      "summary": "The project aims to bring visually impaired individuals together with volunteer gui",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-09-08",
+      "endDate": null,
+      "imageUrl": "https://spc.rotary.org/azureImages/1792760013345YTEwMzA3NGItNTY4NS00Yzk4LTg5M2EtZmIwYjQ0Zjc1N2Y10.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=74253cae-09ed-48bf-ba02-1edec2b42c99",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "31d1adf3-677a-4f44-b004-1887d71422d6",
+      "title": "Impact Bags – Education for Every Child",
+      "summary": "We distributed 100 educational supply bags to help children access essential school materials.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-09-06",
+      "endDate": "2026-09-13",
+      "imageUrl": "https://spc.rotary.org/azureImages/1792955728474OTU5NjQ5ODUtNDUyMy00MjI5LWE0MWItNmRhNWE1ODc1N2Q40.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=31d1adf3-677a-4f44-b004-1887d71422d6",
+      "partnerTypes": [
+        "Other",
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "0e5b57d9-5fe9-49f4-9603-5f6ad6b199e7",
+      "title": "Healthy Children, Brighter Tomorrows",
+      "summary": "Providing 52 students with essential school supplies through Rotary club collaboration.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-09-05",
+      "endDate": "2026-09-05",
+      "imageUrl": "https://spc.rotary.org/azureImages/1797179575306ZjBlNDc5NjctODdiZi00M2Y4LTg4NWMtYTFhNjc2ZTJhZjBl1.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=0e5b57d9-5fe9-49f4-9603-5f6ad6b199e7",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "7431ce85-3d69-489c-b268-25de73ae8cd0",
+      "title": "Stockholm Meeting",
+      "summary": "international Meeting",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-09-04",
+      "endDate": "2026-09-04",
+      "imageUrl": "https://spc.rotary.org/azureImages/1793304246566NzRkOWM1MTctMTUzOS00MjljLWE4NWUtNzJmN2Y0Y2Q4N2Q40.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=7431ce85-3d69-489c-b268-25de73ae8cd0",
       "partnerTypes": [
         "Rotaract Club"
       ]
@@ -300,16 +1222,79 @@
       ]
     },
     {
-      "id": "805c1f50-9955-43fe-89d3-07a959eb1494",
-      "title": "CENA SOLIDALE CACCIAGIONE - 2027 > AGORA' FILOS",
-      "summary": "LA RACCOLTA FONDI HA FINALITA' BENEFICHE /AGORA' FILOS - VIADANA",
+      "id": "3446bc73-8d5f-4d11-8358-56b8ac714f94",
+      "title": "AISM",
+      "summary": "sosteniamo la ricerca contro la sclerosi multipla",
       "country": "Italy",
       "city": null,
-      "status": "Club Actions",
+      "status": "Service Projects",
+      "startDate": "2026-09-01",
+      "endDate": "2026-11-22",
+      "imageUrl": "https://spc.rotary.org/azureImages/1796071536799OTJiNzk2OWQtODhlOS00ZDk0LWIwMWUtMWIyODFhMWZkNDdl0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=3446bc73-8d5f-4d11-8358-56b8ac714f94",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "b587e9cf-adc9-4368-b61c-b1a792bfacff",
+      "title": "CENA SOLIDALE CACCIAGIONE - 2027",
+      "summary": "LA RACCOLTA FONDI HA FINALITA' BENEFICHE VERSO C.A.V. Centro Aiuto alla Vita MANTOVA",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Projects",
       "startDate": "2026-09-01",
       "endDate": null,
       "imageUrl": null,
-      "spcUrl": "https://spc.rotary.org/project?guid=805c1f50-9955-43fe-89d3-07a959eb1494",
+      "spcUrl": "https://spc.rotary.org/project?guid=b587e9cf-adc9-4368-b61c-b1a792bfacff",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "226fdca0-6f33-4011-8ee9-b342dc35b61b",
+      "title": "HAIR SMILE taglia per donare, dona per aiutare",
+      "summary": "Donazione di ciocche di capelli per la creazione di parrucche per gli ammalati oncologici",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-09-01",
+      "endDate": null,
+      "imageUrl": "https://spc.rotary.org/azureImages/1796464744370MzU0NGI5MDUtMTVlNC00NDAwLWJiZjEtNzllZjY0OWIzZmMx0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=226fdca0-6f33-4011-8ee9-b342dc35b61b",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "880ad9d2-eda9-497c-9cb5-44bfbac0e7e2",
+      "title": "Ronda della solidarietà 2026-27",
+      "summary": "Ogni martedì sera portiamo cibo, vestiti e materiali di prima necessità ai senzatetto.",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-09-01",
+      "endDate": null,
+      "imageUrl": "https://spc.rotary.org/azureImages/1796989329137YzJlYzY5NTAtODE2Ny00N2VkLWIwN2MtN2RiMzUxODU2Yjlm0.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=880ad9d2-eda9-497c-9cb5-44bfbac0e7e2",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "f4317c95-b801-41e4-bbd3-a111a3fe9ff1",
+      "title": "A bowl of food, a bowl of water.",
+      "summary": "Cute furry friends",
+      "country": "Turkey",
+      "city": null,
+      "status": "Club Actions",
+      "startDate": "2026-08-31",
+      "endDate": "2026-08-31",
+      "imageUrl": "https://spc.rotary.org/azureImages/vedioPlaceHolder.png",
+      "spcUrl": "https://spc.rotary.org/project?guid=f4317c95-b801-41e4-bbd3-a111a3fe9ff1",
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
@@ -329,6 +1314,21 @@
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
+      ]
+    },
+    {
+      "id": "7bdc4a0a-5c98-4adb-a64c-574ed4b14c26",
+      "title": "Lend a helping hand to paws I - Patilere El UzatI",
+      "summary": "Assistance with food, medical treatment, and shelter for pets in need or those that have been abando",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-08-30",
+      "endDate": null,
+      "imageUrl": "https://spc.rotary.org/azureImages/1794787252849NTUyNGIwZDYtNjI1NC00YWFmLTgyNjktYzQyYWQ4YzYyNzMz0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=7bdc4a0a-5c98-4adb-a64c-574ed4b14c26",
+      "partnerTypes": [
+        "Rotaract Club"
       ]
     },
     {
@@ -366,12 +1366,27 @@
       ]
     },
     {
+      "id": "b7139a33-3953-4cfc-a8fe-49e462304222",
+      "title": "From Our Meetings to Our Services",
+      "summary": "As Rotaract, we supported women’s health and awareness of preventive healthcare by covering the cost",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-08-24",
+      "endDate": "2026-08-24",
+      "imageUrl": "https://spc.rotary.org/azureImages/1793299119466NzRkOWM1MTctMTUzOS00MjljLWE4NWUtNzJmN2Y0Y2Q4N2Q40.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=b7139a33-3953-4cfc-a8fe-49e462304222",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
       "id": "9a0cce60-b353-4f82-a1dc-596b9037dd6f",
       "title": "Halis Karakas Kindergarten Classroom Project",
       "summary": "A kindergarten classroom for children in the earthquake-affected region of Kahramanmaraş.",
       "country": "Turkey",
       "city": null,
-      "status": "Club Actions",
+      "status": "Service Projects",
       "startDate": "2026-08-24",
       "endDate": "2026-09-03",
       "imageUrl": "https://spc.rotary.org/azureImages/1788428993536NGZlNzg3MzMtZWNmZS00YjI0LWI4ODgtNjc4OTc1NmY3YTc50.jpeg",
@@ -398,6 +1413,23 @@
       ]
     },
     {
+      "id": "0b309673-fe5c-4b9b-9035-94af702b5ca4",
+      "title": "RotaryChef di dolci  Catania Sud",
+      "summary": "Interact-Rotarcat-Comunità con premiazione finale e tavola rotariana",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-08-22",
+      "endDate": "2026-08-22",
+      "imageUrl": "https://spc.rotary.org/azureImages/1795281334390NzdjNjk3ZjAtOTVkNS00ODJlLWE1MWQtYWZmMTRlNzM0NjBk0.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=0b309673-fe5c-4b9b-9035-94af702b5ca4",
+      "partnerTypes": [
+        "Other",
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
       "id": "e35e1a84-dfc6-49d2-9584-dbf7b4a50a02",
       "title": "CAMPAGNE AUDIO VISUELLE SUR L'EFFECTIF",
       "summary": "Dans le cadre d’une action internationale réunissant plusieurs Clubs Rotaracts",
@@ -414,11 +1446,11 @@
     },
     {
       "id": "f1f52510-fa60-49e5-a8fa-479a67e1c7f2",
-      "title": "CARITAS/MENSA POVERI/BUONI PASTO DIC 2026",
+      "title": "CARITAS/S.SIMONE-MENSA POVERI/BUONI PASTO DIC 2026",
       "summary": "Soddisfare esigenze primarie di persone fragili/svantaggiate",
       "country": "Italy",
       "city": null,
-      "status": "Club Actions",
+      "status": "Service Activities",
       "startDate": "2026-08-20",
       "endDate": null,
       "imageUrl": null,
@@ -439,6 +1471,21 @@
       "endDate": "2026-08-30",
       "imageUrl": "https://spc.rotary.org/azureImages/1788281909033MDg4ZDU5MzktNTAwMS00NzVlLTk1ZjAtYTdhNzI1MjM1YTRi0.jpg",
       "spcUrl": "https://spc.rotary.org/project?guid=802b0337-862e-41fb-96a6-6227f00d5c8d",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "447ff0e0-a8e3-4cae-ab3a-1636b7b52f2a",
+      "title": "Bağımlı Olduğun Tek Şey Sağlığın Olsun",
+      "summary": "Şehrimizde gerçekleşen yarı maratonda bizde Rotaract standımızı açarak yer aldık.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-08-15",
+      "endDate": "2026-08-16",
+      "imageUrl": "https://spc.rotary.org/azureImages/1795728703633YmVmMmQ4YzgtMTQ0NC00YmNkLTg4MDktMTY4OGM0MTQxMjk00.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=447ff0e0-a8e3-4cae-ab3a-1636b7b52f2a",
       "partnerTypes": [
         "Rotaract Club"
       ]
@@ -574,12 +1621,13 @@
       "city": null,
       "status": "Club Actions",
       "startDate": "2026-08-01",
-      "endDate": null,
-      "imageUrl": null,
+      "endDate": "2026-09-30",
+      "imageUrl": "https://spc.rotary.org/azureImages/1794820982570M2Q4OGE5ZmUtMDYwZC00MTIyLTlmYWYtMzJjMjFiMzJiZDgw0.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=39f1f474-e99b-455d-b36e-897be52d4289",
       "partnerTypes": [
         "Rotaract Club",
-        "Rotary Club"
+        "Rotary Club",
+        "Rotary district"
       ]
     },
     {
@@ -596,6 +1644,21 @@
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
+      ]
+    },
+    {
+      "id": "3b376845-2d7c-419e-b176-3a322b9a5680",
+      "title": "Şirintepe Kıyafet Bağışı",
+      "summary": "İkinci El Pazarı satışından geriye kalan kıyafetleri ve eşyaları Eskişehir Şirintepe Muhtarlığı’na t",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-07-31",
+      "endDate": "2026-07-31",
+      "imageUrl": "https://spc.rotary.org/azureImages/1795729353080YmVmMmQ4YzgtMTQ0NC00YmNkLTg4MDktMTY4OGM0MTQxMjk00.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=3b376845-2d7c-419e-b176-3a322b9a5680",
+      "partnerTypes": [
+        "Rotaract Club"
       ]
     },
     {
@@ -672,6 +1735,22 @@
       "imageUrl": "https://spc.rotary.org/azureImages/1792427250885M2RiNzZiN2MtOWVjNi00MTExLWI1ZmUtNTI0NmRjZWZhNzgy0.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=f75a1b89-ce0e-4e60-9a61-041e0c683a04",
       "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "ed88e4a0-177b-4ec5-b7af-a1ecbe5e4606",
+      "title": "İkinci El Pazarı",
+      "summary": "Barınakta ki dostlarımıza mama almak için ikinci el satışı gerçekleştirdik.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-07-26",
+      "endDate": "2026-07-26",
+      "imageUrl": "https://spc.rotary.org/azureImages/1795727702633YmVmMmQ4YzgtMTQ0NC00YmNkLTg4MDktMTY4OGM0MTQxMjk00.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=ed88e4a0-177b-4ec5-b7af-a1ecbe5e4606",
+      "partnerTypes": [
+        "Other",
         "Rotaract Club"
       ]
     },
@@ -821,6 +1900,22 @@
       ]
     },
     {
+      "id": "967b19f9-f54e-41a9-8da1-81c5888d2577",
+      "title": "A Sunday at the pool - Una domenica in piscina",
+      "summary": "Rotary in the swimming pool to help disabled people - Il Rotary in piscina per aiutare la disabilità",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-07-15",
+      "endDate": "2026-10-11",
+      "imageUrl": "https://spc.rotary.org/azureImages/1794764108843NjM5OTk4Y2MtMWY2Yi00ZThhLWE2YWQtMWFkN2VhMGRkZDEw0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=967b19f9-f54e-41a9-8da1-81c5888d2577",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
       "id": "e92d5e40-9875-4ab9-8f08-ddd729f40978",
       "title": "İLK ADIM",
       "summary": "YENİ DOGAN ÜNİTESİ ANNE BEBEK ÇANTALARI",
@@ -831,6 +1926,22 @@
       "endDate": "2026-07-30",
       "imageUrl": "https://spc.rotary.org/azureImages/1787687389757MzU5MWE3NWItMzAxZS00MjMyLWEzYWMtNmY2M2I2NzM3OWNi2.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=e92d5e40-9875-4ab9-8f08-ddd729f40978",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "e86bb987-b147-4c97-bddb-cdc7a6fdec09",
+      "title": "Archaeo Camp 2026",
+      "summary": "intercultural interaction",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-07-11",
+      "endDate": "2026-07-18",
+      "imageUrl": "https://spc.rotary.org/azureImages/1793303235656NzRkOWM1MTctMTUzOS00MjljLWE4NWUtNzJmN2Y0Y2Q4N2Q40.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=e86bb987-b147-4c97-bddb-cdc7a6fdec09",
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
@@ -944,6 +2055,22 @@
       ]
     },
     {
+      "id": "170841cd-8997-4c70-ac87-40b93ad884ad",
+      "title": "A Healthy Start – Newborn Care Kits",
+      "summary": "We provide essential newborn care kits to support mothers and babies during their first days.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-07-05",
+      "endDate": "2026-07-19",
+      "imageUrl": "https://spc.rotary.org/azureImages/1792956131371OTU5NjQ5ODUtNDUyMy00MjI5LWE0MWItNmRhNWE1ODc1N2Q40.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=170841cd-8997-4c70-ac87-40b93ad884ad",
+      "partnerTypes": [
+        "Other",
+        "Rotaract Club"
+      ]
+    },
+    {
       "id": "54f32bd9-0337-4bd7-9f24-56edfbce61c3",
       "title": "Memory to Hope: July",
       "summary": "Unused but usable household items are donated to the families in need on July",
@@ -976,6 +2103,22 @@
       ]
     },
     {
+      "id": "895d4704-14cb-4428-924c-8684dd2f059d",
+      "title": "short term summer camp",
+      "summary": "short term summer camp have been done by two rotary club namely samsun and Amasya Yeşilırmak",
+      "country": "Turkey",
+      "city": null,
+      "status": "Club Actions",
+      "startDate": "2026-07-04",
+      "endDate": "2026-07-12",
+      "imageUrl": "https://spc.rotary.org/azureImages/1797162354104M2RkNTQ5YTctZWY0OC00NjYwLTk1M2QtMmU4ZmExYTRhMzdj0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=895d4704-14cb-4428-924c-8684dd2f059d",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
       "id": "64773709-eda5-4688-9c1c-bda5a8313c6a",
       "title": "CONNESSIONI DI VALORE",
       "summary": "Educare alle relazioni, alle emozioni e all’uso consapevole della rete",
@@ -986,6 +2129,22 @@
       "endDate": null,
       "imageUrl": null,
       "spcUrl": "https://spc.rotary.org/project?guid=64773709-eda5-4688-9c1c-bda5a8313c6a",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "c7d97b24-2445-4ce3-ada5-fffe794f727b",
+      "title": "Joyful group dances - Balli di gruppo in allegria",
+      "summary": "Everyone on the dance floor with disabled friends - Tutti in pista a ballare con gli amici disabili",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-07-01",
+      "endDate": "2026-11-29",
+      "imageUrl": "https://spc.rotary.org/azureImages/1797255850294MDJiNjA5NGEtYzQzOC00M2E4LTg0MGMtMTZkODhiNDVkMTli0.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=c7d97b24-2445-4ce3-ada5-fffe794f727b",
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
@@ -1041,6 +2200,69 @@
       ]
     },
     {
+      "id": "d6de9f29-49fd-48ba-9730-66611d3c4a02",
+      "title": "Prima che diventi disagio a.r. 26/27 Distretto 203",
+      "summary": "Prima che diventi disagio - service di prevenzione del disagio psicologico negli adolescenti",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-07-01",
+      "endDate": null,
+      "imageUrl": "https://spc.rotary.org/azureImages/1797182766788MDQ1NDk3MDAtMWU4YS00ZGUwLThmYzEtMjU2ODkyZmNkMTYw0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=d6de9f29-49fd-48ba-9730-66611d3c4a02",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "d62ad1fc-0c3f-4339-8077-d749cdb62c80",
+      "title": "Rifacimento area esterna Casa di Leda",
+      "summary": "Ridare vita al giardino per i bambini",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-07-01",
+      "endDate": "2026-08-01",
+      "imageUrl": "https://spc.rotary.org/azureImages/1796072542927OTJiNzk2OWQtODhlOS00ZDk0LWIwMWUtMWIyODFhMWZkNDdl0.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=d62ad1fc-0c3f-4339-8077-d749cdb62c80",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "513d4c9d-f547-4bee-ad73-99354f82afcf",
+      "title": "ROTARY CAMPUS MEDITERRANEUS 2027 RYLA DISTRETTUALE",
+      "summary": "Radici di Pace semi di leadership-Il Rotary International per il futuro dei giovani del Mediterraneo",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-07-01",
+      "endDate": null,
+      "imageUrl": "https://spc.rotary.org/azureImages/1793401248180OGFlZTg1NDgtNTYzYi00ZGFiLTkwMDgtMTQyNTcwZGY1M2Rj0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=513d4c9d-f547-4bee-ad73-99354f82afcf",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "5f0649ca-ab83-45c8-9629-36c369b92b43",
+      "title": "Vedere l'Invisibile",
+      "summary": "Progetto per promuovere inclusione, consapevolezza e sostegno alle persone nello spettro autistico.",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-07-01",
+      "endDate": null,
+      "imageUrl": "https://spc.rotary.org/azureImages/1792745379102NjExMzBhNTEtNzM5Mi00MzlhLWIxY2MtMWNkMGVjMDQwMmEy0.png",
+      "spcUrl": "https://spc.rotary.org/project?guid=5f0649ca-ab83-45c8-9629-36c369b92b43",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
       "id": "e4df976f-534a-49da-9881-be4b6511b35a",
       "title": "Progetto cuore connesso",
       "summary": "Monitoraggio a distanza degli scompensi cardiaci con l'utilizzo della telemedicina",
@@ -1065,7 +2287,7 @@
       "status": "Club Actions",
       "startDate": "2026-06-25",
       "endDate": null,
-      "imageUrl": null,
+      "imageUrl": "https://spc.rotary.org/azureImages/1794308747358N2I0OTU0MDItNTJkYS00N2I2LWE1YTMtZjZmNmU3YzI0OWRl0.jpg",
       "spcUrl": "https://spc.rotary.org/project?guid=bdd8b333-442f-4988-bc3d-14ea172f6b03",
       "partnerTypes": [
         "Rotaract Club",
@@ -1167,22 +2389,6 @@
       ]
     },
     {
-      "id": "6fcb5c21-ad76-4f3e-81fe-dead94acb62b",
-      "title": "Aprendamos a comunicar",
-      "summary": "Formamos a grupos de personas para afrontar distintos tipos de entrevista de trabajo",
-      "country": "Spain",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2026-06-01",
-      "endDate": null,
-      "imageUrl": "https://spc.rotary.org/azureImages/1780943786921ZTM1ODU0ODUtNmM3Yi00MTZmLWI2NTUtYmNjZmMwOGEyNjg31.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=6fcb5c21-ad76-4f3e-81fe-dead94acb62b",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
       "id": "130820c5-4d5d-49ff-ac90-feb57453299c",
       "title": "Hilo de esperanza",
       "summary": "Mercadillo solidario de ropa donada para comprar vestimenta especial para personas piel de mariposa",
@@ -1266,7 +2472,7 @@
       "summary": "A Rotary environmental project supporting the safe journey of sea turtle hatchlings from their nests",
       "country": "Turkey",
       "city": null,
-      "status": "Club Actions",
+      "status": "Service Projects",
       "startDate": "2026-05-20",
       "endDate": "2026-08-16",
       "imageUrl": "https://spc.rotary.org/azureImages/1787132170757NGZlNzg3MzMtZWNmZS00YjI0LWI4ODgtNjc4OTc1NmY3YTc50.jpeg",
@@ -1561,6 +2767,21 @@
       ]
     },
     {
+      "id": "f947b5e1-d785-4c39-97d6-d8d45691e0e4",
+      "title": "48 Hours: Being a Child",
+      "summary": "48 hours of bringing joy, hope, and music to children through meaningful experiences.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-04-10",
+      "endDate": "2026-04-26",
+      "imageUrl": "https://spc.rotary.org/azureImages/1795341862440ODc2ODkyYzMtOTZhZC00OTE1LWJkZDgtYzhiMjQzYWQ0OWMw0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=f947b5e1-d785-4c39-97d6-d8d45691e0e4",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
       "id": "6af6afd0-5814-4429-83d1-9d8305694308",
       "title": "Aqualytics",
       "summary": "A website for testing individual water footprint and get personalized reccomendations about it",
@@ -1571,6 +2792,21 @@
       "endDate": null,
       "imageUrl": "https://spc.rotary.org/azureImages/1776439742891ZTFhYWUzMGQtYTc0ZC00MTlhLWJhNGEtOTM1YjMyZTBlZjIy0.jpg",
       "spcUrl": "https://spc.rotary.org/project?guid=6af6afd0-5814-4429-83d1-9d8305694308",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "0301a45b-360b-47f5-964d-26f9e43f5562",
+      "title": "Beyond Words",
+      "summary": "Building connections through sign language and raising awareness beyond words.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-04-03",
+      "endDate": "2026-04-10",
+      "imageUrl": "https://spc.rotary.org/azureImages/1795341075072ODc2ODkyYzMtOTZhZC00OTE1LWJkZDgtYzhiMjQzYWQ0OWMw0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=0301a45b-360b-47f5-964d-26f9e43f5562",
       "partnerTypes": [
         "Rotaract Club"
       ]
@@ -2482,22 +3718,6 @@
       ]
     },
     {
-      "id": "bc6c6198-cee8-4aaf-832a-5df5c6575d3d",
-      "title": "Banco Farmaceutico",
-      "summary": "Giornata nazionale di Raccolta del Farmaco:",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2026-02-10",
-      "endDate": "2026-02-16",
-      "imageUrl": "https://spc.rotary.org/azureImages/1772220130892YTQwYTUyODAtNTYyOC00NWIwLTgxYzgtOTUwMjFiZjA2NzUy0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=bc6c6198-cee8-4aaf-832a-5df5c6575d3d",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
       "id": "271e5e2b-87f1-4a58-a20d-714ed8f1ce5c",
       "title": "Recupero e valorizzazione del patrimonio locale",
       "summary": "progetto di restauro conservativo della statua della Vittoria Alata e pulizia obelisco",
@@ -2525,22 +3745,6 @@
       "endDate": "2026-03-02",
       "imageUrl": "https://spc.rotary.org/azureImages/1779214286715ZjIxZTMwNTgtZWEwNC00YjJmLWExZjUtMzk2OTYzOWRhMzA20.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=c6447cd2-af1a-482e-9ab3-0542fea30e78",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "56469799-631c-4368-a418-8b2ae291de05",
-      "title": "RYLA JUNIOR GRUPPO TERRE PADANE",
-      "summary": "Sponsorizzazione di 2 giovane",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2026-02-06",
-      "endDate": null,
-      "imageUrl": null,
-      "spcUrl": "https://spc.rotary.org/project?guid=56469799-631c-4368-a418-8b2ae291de05",
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
@@ -2592,39 +3796,6 @@
       "partnerTypes": [
         "Interact Club",
         "Rotaract Club"
-      ]
-    },
-    {
-      "id": "a1c8e220-8921-41da-ba78-c4eb69f36cc6",
-      "title": "“Il Rotary e le sue Vie d'Azione”,",
-      "summary": "Incontro di formazione con il DGN Casimiro Gaetano Castronovo.",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2026-02-02",
-      "endDate": "2026-03-26",
-      "imageUrl": "https://spc.rotary.org/azureImages/1773825552864NjRmNDlmNDMtYWVmZi00NmYyLTg4YTQtNWIyZmI2MDk4MzQ40.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=a1c8e220-8921-41da-ba78-c4eb69f36cc6",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "2269e7c5-316b-4b1d-9f5f-1597a84e625b",
-      "title": "IN-ORCHESTRA \"Il Suono del Cambiamento\"",
-      "summary": "Laboratorio per la realizzazione di un'orchestra inclusiva",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2026-02-02",
-      "endDate": "2026-05-06",
-      "imageUrl": "https://spc.rotary.org/azureImages/1777412844963Mjc1ZmE1MzEtNTEwNy00OWE3LWE2ZjQtOThkYTRkYTM3NjM30.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=2269e7c5-316b-4b1d-9f5f-1597a84e625b",
-      "partnerTypes": [
-        "Interact Club",
-        "Rotaract Club",
-        "Rotary Club"
       ]
     },
     {
@@ -2688,23 +3859,6 @@
       "spcUrl": "https://spc.rotary.org/project?guid=bfcef978-1cab-400c-9e7b-f1c1300a5edb",
       "partnerTypes": [
         "Rotaract Club"
-      ]
-    },
-    {
-      "id": "99df2e78-755c-4247-8e72-bf7760f51e7c",
-      "title": "Concerto Duo Spezzano-Grande",
-      "summary": "Concerto Duo Violoncello e Pianoforte Andrea Spezzano-Giancarlo Grande",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2026-02-01",
-      "endDate": "2026-03-01",
-      "imageUrl": "https://spc.rotary.org/azureImages/1772648283811Mjc1ZmE1MzEtNTEwNy00OWE3LWE2ZjQtOThkYTRkYTM3NjM30.JPG",
-      "spcUrl": "https://spc.rotary.org/project?guid=99df2e78-755c-4247-8e72-bf7760f51e7c",
-      "partnerTypes": [
-        "Interact Club",
-        "Rotaract Club",
-        "Rotary Club"
       ]
     },
     {
@@ -2805,22 +3959,6 @@
       ]
     },
     {
-      "id": "3e07ba32-e6d7-45d6-ba1f-cf755eeb642f",
-      "title": "IT 𝙏𝘼𝙆𝙀𝙎 𝘼 𝙑𝙄𝙇𝙇𝘼𝙂𝙀",
-      "summary": "𝘿𝙞𝙨𝙩𝙪𝙧𝙗𝙞 𝙙𝙚𝙡 𝘾𝙤𝙢𝙥𝙤𝙧𝙩𝙖𝙢𝙚𝙣𝙩𝙤 𝘼𝙡𝙞𝙢𝙚𝙣𝙩𝙖𝙧𝙚",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2026-01-30",
-      "endDate": null,
-      "imageUrl": "https://spc.rotary.org/azureImages/1769795291163M2Q2NDFhMTctODQwMi00NzU1LTg3NTktN2FkZjcxMGVhMTFl0.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=3e07ba32-e6d7-45d6-ba1f-cf755eeb642f",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
       "id": "41505709-0d29-4b32-962b-b9e5688b949f",
       "title": "Passi di speranza",
       "summary": "Donazione di parrucche per donne malate oncologiche",
@@ -2833,22 +3971,6 @@
       "spcUrl": "https://spc.rotary.org/project?guid=41505709-0d29-4b32-962b-b9e5688b949f",
       "partnerTypes": [
         "Interact Club",
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "ac745dc3-99d6-487a-81c4-17ca01c52764",
-      "title": "Punto Allattamento",
-      "summary": "Realizzazione di una cabina per l'allattamento nel centro di Catanzaro.",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2026-01-26",
-      "endDate": null,
-      "imageUrl": null,
-      "spcUrl": "https://spc.rotary.org/project?guid=ac745dc3-99d6-487a-81c4-17ca01c52764",
-      "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
       ]
@@ -2916,21 +4038,6 @@
       ]
     },
     {
-      "id": "ac6ffb02-f2ff-4c11-9447-95b8ef4b63fa",
-      "title": "Un sorriso in corsia",
-      "summary": "Regalare un sorriso ai bambini ricoverati all'Ospedale Civile di Vigevano",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2026-01-17",
-      "endDate": "2026-01-17",
-      "imageUrl": "https://spc.rotary.org/azureImages/1768683546323NGQ2ZjUwMjMtMjg4Ni00ZWFjLWI3YjktN2M0MmMxY2QzZjQ10.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=ac6ffb02-f2ff-4c11-9447-95b8ef4b63fa",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
       "id": "1051f5e0-910e-4450-845f-fec8b5264bdc",
       "title": "Ayna Band concert",
       "summary": "Ayna band gives a concert to cover the needs of ZİÇEV",
@@ -2988,22 +4095,6 @@
       "endDate": null,
       "imageUrl": "https://spc.rotary.org/azureImages/1773431974315ZjFhZDViMmYtZWRiYi00ZmIwLTlkYmEtMzZmN2IzN2Q4N2Jh5.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=e2c2d442-6b62-4f88-a39d-044c68f72186",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "16c2f23a-92dd-418e-be7e-37b52de9d60c",
-      "title": "La lirica come strumento di inclusione",
-      "summary": "Musica inclusiva",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2026-01-02",
-      "endDate": "2026-02-08",
-      "imageUrl": "https://spc.rotary.org/azureImages/1771535938605NjdkZTNjNjItN2MwYy00YWNjLWEzNDItYmJkYTk0ZTc4YzNj0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=16c2f23a-92dd-418e-be7e-37b52de9d60c",
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
@@ -3378,38 +4469,6 @@
       ]
     },
     {
-      "id": "89e21df1-0525-48b3-b841-43b8d1366b7b",
-      "title": "RAMPE DI LEGO -Inclusione scolastica e social",
-      "summary": "Inclusione scolastica e sociale di giovani con disabilità",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-12-11",
-      "endDate": "2025-12-12",
-      "imageUrl": "https://spc.rotary.org/azureImages/1766922790883OGNkZjcxODctYWYwYi00M2NlLTljNGYtYmNlODJmYTZiNzNm0.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=89e21df1-0525-48b3-b841-43b8d1366b7b",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "a4782db7-5cf3-463e-898e-ecd6ba4590b4",
-      "title": "Concerto “Non Gioco più - Mina Songbook”",
-      "summary": "Concerto con Daria Biancardi e Giuseppe Milici per sostegno al progetto End Polio Now",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-12-10",
-      "endDate": "2025-12-10",
-      "imageUrl": "https://spc.rotary.org/azureImages/1767180817631MGYyOTNkZmItNzk4OS00ZmQ2LWFjYmUtOGFkMzU2MTlmMWYy0.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=a4782db7-5cf3-463e-898e-ecd6ba4590b4",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
       "id": "b3842f4c-01b9-49ac-96f5-74649e13b6f6",
       "title": "Dona un sorriso",
       "summary": "Raccolta e donazione di oltre 150 giocattoli per regalare gioia ai bambini più fragili a Natale.",
@@ -3432,7 +4491,7 @@
       "city": null,
       "status": "Club Actions",
       "startDate": "2025-12-10",
-      "endDate": null,
+      "endDate": "2026-09-23",
       "imageUrl": "https://spc.rotary.org/azureImages/1774633915132NjcxODMzMDYtOTc1OC00OTM1LWEyMGQtYmJiMWQ4ODljZTQ00.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=6eaabeb2-45ff-49cb-b200-d9fa5bd4da90",
       "partnerTypes": [
@@ -3519,22 +4578,6 @@
       ]
     },
     {
-      "id": "98892a0e-2dfb-474e-87d1-480225e9352b",
-      "title": "Concerto Solidale: “Un Concerto per la Speranza”.",
-      "summary": "Il Rotary fa rete per i giovani musicisti dell’Istituto Comprensivo Statale “Giuseppe Di Vittorio”.",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-12-01",
-      "endDate": "2026-03-16",
-      "imageUrl": "https://spc.rotary.org/azureImages/1769419912804NjRmNDlmNDMtYWVmZi00NmYyLTg4YTQtNWIyZmI2MDk4MzQ40.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=98892a0e-2dfb-474e-87d1-480225e9352b",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
       "id": "8913cebf-6a75-4167-aae5-5235583013cf",
       "title": "Banque alimentaire",
       "summary": "présent pour l’édition 2025 de la collecte nationale de la Banque Alimentaire",
@@ -3545,21 +4588,6 @@
       "endDate": "2025-11-29",
       "imageUrl": "https://spc.rotary.org/azureImages/1764674943236ZGE0OTZmYzItZWQzNS00ODMxLWI3YjEtMjI1MTc5ODJlMWM20.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=8913cebf-6a75-4167-aae5-5235583013cf",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "a91b9675-b404-49ed-9fda-d9840870e9d3",
-      "title": "One Day For All",
-      "summary": "As part of “One Day for All” initiative, we held a “Mind & Body Defence Workshop”",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-11-29",
-      "endDate": "2025-11-29",
-      "imageUrl": "https://spc.rotary.org/azureImages/1764967372856ZmYxYjRlZjgtZjg4Yy00NDllLThkOTktOTBjOTQ0Mzc2NmZl0.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=a91b9675-b404-49ed-9fda-d9840870e9d3",
       "partnerTypes": [
         "Rotaract Club"
       ]
@@ -3579,36 +4607,6 @@
         "Interact Club",
         "Rotaract Club",
         "Rotary Club"
-      ]
-    },
-    {
-      "id": "40ddd2e8-d165-410e-a769-79e5eff3c064",
-      "title": "Bright Smiles in Our School",
-      "summary": "During Dental Health Week, children received dental hygiene education and kits.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-11-27",
-      "endDate": "2025-11-27",
-      "imageUrl": "https://spc.rotary.org/azureImages/1764827846055ZTU1NDE2OGMtMWZkMy00MzBlLWFiN2MtMDhhYTk1ZGNhNWVj0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=40ddd2e8-d165-410e-a769-79e5eff3c064",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "74f382c1-9412-43f4-a44c-4e1399042e4f",
-      "title": "From Dream to 3D: Youth STEM & Printing",
-      "summary": "We donated a 3D printer and trained an entire high school in 3D design and printing.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-11-27",
-      "endDate": "2025-11-27",
-      "imageUrl": "https://spc.rotary.org/azureImages/1765269500681ODM5MzM3YTYtYmJkNS00OTlkLWFjNjgtNzE0M2ExZjk1YTI11.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=74f382c1-9412-43f4-a44c-4e1399042e4f",
-      "partnerTypes": [
-        "Rotaract Club"
       ]
     },
     {
@@ -3747,22 +4745,6 @@
       ]
     },
     {
-      "id": "65538ac0-686f-453e-b795-c6150646a4d5",
-      "title": "DOPOSCUOLA ALUNNI SCUOLA PRIMARIA",
-      "summary": "Doposcuola dedicato ai bambini provenienti da famiglie meno abbienti.",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-11-20",
-      "endDate": "2026-06-20",
-      "imageUrl": "https://spc.rotary.org/azureImages/1766124953333NjRmNDlmNDMtYWVmZi00NmYyLTg4YTQtNWIyZmI2MDk4MzQ40.png",
-      "spcUrl": "https://spc.rotary.org/project?guid=65538ac0-686f-453e-b795-c6150646a4d5",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
       "id": "5e77dd9a-7882-4e9e-ae7c-4d8d90d7fe09",
       "title": "\"A volte le parole non bastano: servono i colori\"",
       "summary": "Pomeriggio presso una parrocchia di Bari per realizzare un corso di pittura creativa con i bimbi",
@@ -3773,21 +4755,6 @@
       "endDate": "2025-11-28",
       "imageUrl": "https://spc.rotary.org/azureImages/1781728949824OTIxY2JmNzYtNzMwYS00ODk2LWE5NDUtZGEzNmRhNzA4NDQy0.png",
       "spcUrl": "https://spc.rotary.org/project?guid=5e77dd9a-7882-4e9e-ae7c-4d8d90d7fe09",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "2a6d4a2a-72f7-4811-80af-b9fa013efa63",
-      "title": "Uluslararası Satranç Turnuvası",
-      "summary": "4 ülke birleşerek yaptığımız satranç turnuvasında satrancı kullanarak kültürlerimizi tanıtıyoruz",
-      "country": "Turkey",
-      "city": null,
-      "status": "Service Projects",
-      "startDate": "2025-11-19",
-      "endDate": "2025-11-20",
-      "imageUrl": "https://spc.rotary.org/azureImages/1764406013425NjAwM2I0NDUtYWQ3ZC00NzM5LTk2OTMtOGRlYTk3N2UxYzcy0.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=2a6d4a2a-72f7-4811-80af-b9fa013efa63",
       "partnerTypes": [
         "Rotaract Club"
       ]
@@ -3933,36 +4900,6 @@
       ]
     },
     {
-      "id": "a1c0310c-5422-4130-9bad-5f82f6306b59",
-      "title": "Strong Women, Strong Tomorrows",
-      "summary": "The first phase of our “Strong Women, Strong Tomorrows” project—preparing and delivering the kits—ha",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-11-14",
-      "endDate": "2025-11-25",
-      "imageUrl": "https://spc.rotary.org/azureImages/1764280550850MDMzODFiNDUtMjk2Yi00MzRmLTkyNGQtNjg5ZDkzMDQ1ZTg22.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=a1c0310c-5422-4130-9bad-5f82f6306b59",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "d679de71-7c88-4352-8404-de74e4925535",
-      "title": "CULTURE BOX - IRELAND",
-      "summary": "A cultural exchange with Dublin Rotaract through sharing culture boxes.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-11-13",
-      "endDate": "2025-11-13",
-      "imageUrl": "https://spc.rotary.org/azureImages/1763380136543YzM4NzAzYjYtOWJkNS00MmIyLTkxZDktODI1YzkwOTgwMzVl0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=d679de71-7c88-4352-8404-de74e4925535",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
       "id": "a69fcd8b-c1a9-4ee1-a40c-95a2065063a9",
       "title": "One World, Many Actions",
       "summary": "Promoted peace, empathy, and harmony with kindergarten students through creative drawing activities.",
@@ -4011,52 +4948,6 @@
       ]
     },
     {
-      "id": "f8236224-b244-43dd-af82-28591fb4a0d1",
-      "title": "TOPLUMSAL CİNSİYET EŞİTLİĞİ SÖYLEMLERİ",
-      "summary": "Our project offered an interactive DEI workshop that highlighted language-based stereotypes and prom",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-11-12",
-      "endDate": "2025-11-12",
-      "imageUrl": "https://spc.rotary.org/azureImages/1764595157497YTU4MWQyNTctMWEwNS00NTExLTk2ZDItMGQxYzU5MTdiYzk51.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=f8236224-b244-43dd-af82-28591fb4a0d1",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "26d78e54-42db-480c-ba6d-fb61c7e1f4af",
-      "title": "HAIR SMILE",
-      "summary": "Donazione di ciocche di capelli per la creazione di parrucche per gli ammalati oncologici",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-11-10",
-      "endDate": null,
-      "imageUrl": "https://spc.rotary.org/azureImages/1770202435486YTliZDI3ZTktOTM1NC00ZTA4LWJiNTgtZGYxOTQxYzRjMjUw0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=26d78e54-42db-480c-ba6d-fb61c7e1f4af",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "c8f63e73-1698-41ae-97d9-d15aed33f117",
-      "title": "Learning at the Tree of Life",
-      "summary": "We held an inclusive Atatürk-themed T-shirt workshop with autistic children and their mothers.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-11-10",
-      "endDate": "2025-11-10",
-      "imageUrl": "https://spc.rotary.org/azureImages/1763623428341Mzg5ZjQ0YzMtNjUzZS00Y2E4LTkzY2ItOWU2NTQ5YTI3ZDFl0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=c8f63e73-1698-41ae-97d9-d15aed33f117",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
       "id": "bd7d6df4-800b-4a5f-ab17-2fdae3a32b25",
       "title": "Priority Seat",
       "summary": "Toplumda farkındalık yaratmak ve kapsayıcı bir ortam oluşturmak amacıyla Güzelyalı Rotaract Kulübü o",
@@ -4069,23 +4960,6 @@
       "spcUrl": "https://spc.rotary.org/project?guid=bd7d6df4-800b-4a5f-ab17-2fdae3a32b25",
       "partnerTypes": [
         "Rotaract Club"
-      ]
-    },
-    {
-      "id": "6932b3bd-e3e1-4a78-93c4-506d6072d88f",
-      "title": "UNA MANO VE.LA. DIAMO",
-      "summary": "Traversata golfo di Salerno [Salerno-Cetara] in barca per ragazzi diversamente abili",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-11-10",
-      "endDate": "2026-06-14",
-      "imageUrl": "https://spc.rotary.org/azureImages/1782634076284NTczNjA2NTktOGQ0ZS00YzBjLTk3MGQtYWQ4Y2U2NDczNjMz0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=6932b3bd-e3e1-4a78-93c4-506d6072d88f",
-      "partnerTypes": [
-        "Interact Club",
-        "Rotaract Club",
-        "Rotary Club"
       ]
     },
     {
@@ -4130,21 +5004,6 @@
       "endDate": "2025-11-07",
       "imageUrl": "https://spc.rotary.org/azureImages/1764673772988ZGE0OTZmYzItZWQzNS00ODMxLWI3YjEtMjI1MTc5ODJlMWM22.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=3c13b0e4-e521-434e-b460-574155b4595e",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "633e9177-95fb-446d-b9b6-541d9d33ab96",
-      "title": "Meslek Vitrini 04 - Fizyoterapist",
-      "summary": "A short video introducing the physiotherapy profession.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-11-07",
-      "endDate": "2025-11-07",
-      "imageUrl": "https://spc.rotary.org/azureImages/1763379733918YzM4NzAzYjYtOWJkNS00MmIyLTkxZDktODI1YzkwOTgwMzVl0.png",
-      "spcUrl": "https://spc.rotary.org/project?guid=633e9177-95fb-446d-b9b6-541d9d33ab96",
       "partnerTypes": [
         "Rotaract Club"
       ]
@@ -4209,55 +5068,6 @@
       "spcUrl": "https://spc.rotary.org/project?guid=e42532ce-88c4-4481-bff0-9dfd527173e7",
       "partnerTypes": [
         "Rotaract Club"
-      ]
-    },
-    {
-      "id": "bbbb17a6-2be9-4add-8628-2442a6b4f59b",
-      "title": "“Non Gioco Più – Mina Songbook”,",
-      "summary": "Concerto raccolta fondi",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-11-03",
-      "endDate": "2025-12-10",
-      "imageUrl": "https://spc.rotary.org/azureImages/1766135172061NjRmNDlmNDMtYWVmZi00NmYyLTg4YTQtNWIyZmI2MDk4MzQ40.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=bbbb17a6-2be9-4add-8628-2442a6b4f59b",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "d59dd38d-f545-408c-85ac-7a80d1212a72",
-      "title": "\"Progetto \"Scialla!\" 2025-26",
-      "summary": "Educare gli adolescenti al rispetto e all’empatia. formando coscienze civili.",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-11-03",
-      "endDate": "2026-05-15",
-      "imageUrl": "https://spc.rotary.org/azureImages/1771326847275ZjllMjc1ODEtMzY1Ny00NGU1LTg3ZWYtZTg0MzJmYjUyZWYw2.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=d59dd38d-f545-408c-85ac-7a80d1212a72",
-      "partnerTypes": [
-        "Interact Club",
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "8fff9983-5982-4264-93f0-c869f8666c7c",
-      "title": "I ROTARY DELLE MARCHE E MEDICI CON L'AFRICA CUAMM",
-      "summary": "IL ROTARY E MEDICI CON L'AFRICA \"CUAMM\" INSIEME PER I GLOBAL GRANT",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-11-03",
-      "endDate": "2026-02-21",
-      "imageUrl": "https://spc.rotary.org/azureImages/1772476830400MTNjZDQzYTYtYmI5ZS00ZTY2LTg3YWEtMTQ4YWEyZDE2YTQ40.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=8fff9983-5982-4264-93f0-c869f8666c7c",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
       ]
     },
     {
@@ -4402,84 +5212,6 @@
       ]
     },
     {
-      "id": "0046ea1f-f81f-44aa-a6c1-36edc8a703b7",
-      "title": "YER GÖK KIRMIZI BEYAZ",
-      "summary": "Students celebrated Republic Day with film, art, and AI photo gifts honoring Atatürk.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-30",
-      "endDate": "2025-10-30",
-      "imageUrl": "https://spc.rotary.org/azureImages/1763371008176YzM4NzAzYjYtOWJkNS00MmIyLTkxZDktODI1YzkwOTgwMzVl1.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=0046ea1f-f81f-44aa-a6c1-36edc8a703b7",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "1a1d1aa1-05c1-4fbc-ad08-22dda81bb800",
-      "title": "Traditional Kite Festival",
-      "summary": "On October 29, 2025, together with our Dokuz Eylül Rotary family, we held our traditional Kite Festi",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-29",
-      "endDate": "2025-10-29",
-      "imageUrl": "https://spc.rotary.org/azureImages/1764279827081MDMzODFiNDUtMjk2Yi00MzRmLTkyNGQtNjg5ZDkzMDQ1ZTg20.png",
-      "spcUrl": "https://spc.rotary.org/project?guid=1a1d1aa1-05c1-4fbc-ad08-22dda81bb800",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "b938efa4-8db2-44a5-991d-0b203210df9d",
-      "title": "Bugünden Yarına Şimdiden Geleceğe 1.0",
-      "summary": "It is our project through which we provide financial, moral, and cultural support to our young stude",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-28",
-      "endDate": "2025-10-28",
-      "imageUrl": "https://spc.rotary.org/azureImages/1761659865676MjQ1YzBlZDktYjFhZC00ZDRhLWIzZWUtZTk5MTFlODBhNDA10.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=b938efa4-8db2-44a5-991d-0b203210df9d",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "190bef3a-132e-41bf-8b33-912bb05ad368",
-      "title": "If We Walk, There’s a Reason: Republic March",
-      "summary": "On October 28th, during our “If We Walk, There’s a Reason” project, we held the Republic March to ho",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-28",
-      "endDate": null,
-      "imageUrl": "https://spc.rotary.org/azureImages/1763792938572OTJiNWYzYmQtY2QzNC00MGNmLWE3ZDAtZWZmYzJhNWIzZjhi0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=190bef3a-132e-41bf-8b33-912bb05ad368",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "e261f321-381a-4e09-8883-e62eb4deb1e8",
-      "title": "Ortak Toplantı",
-      "summary": "Konuk Konuşmacılı ortak toplantı yaptık",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-28",
-      "endDate": "2025-10-28",
-      "imageUrl": "https://spc.rotary.org/azureImages/1765188043719YzQ0ZDczZmMtMjkxZS00ZTdjLTgxZmItMzlkYzNmNTE2NWMy0.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=e261f321-381a-4e09-8883-e62eb4deb1e8",
-      "partnerTypes": [
-        "Interact Club",
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
       "id": "2d0fc310-623c-4368-857b-74c683095b81",
       "title": "Rotariani...perché? Riflessioni e confronto.",
       "summary": "Aprirsi è fondamentale, aprirsi crea opportunità",
@@ -4560,21 +5292,6 @@
       ]
     },
     {
-      "id": "48d0a0b3-34fd-4878-875b-b384a53c2c54",
-      "title": "Eco Awareness Through Bird Migration",
-      "summary": "Our project raised environmental awareness through an experiential bird-migration nature activity.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-26",
-      "endDate": "2025-11-26",
-      "imageUrl": "https://spc.rotary.org/azureImages/1764533466100YTU4MWQyNTctMWEwNS00NTExLTk2ZDItMGQxYzU5MTdiYzk50.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=48d0a0b3-34fd-4878-875b-b384a53c2c54",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
       "id": "0a45cff1-253f-4515-a623-af08db4ef3f3",
       "title": "Journée de convivialité",
       "summary": "Nos membres ont pu découvrir cette charmante ville tout en faisant vivre les valeurs du Rotary",
@@ -4588,21 +5305,6 @@
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
-      ]
-    },
-    {
-      "id": "64bd37a0-f2c9-4464-b7cc-a39446faf994",
-      "title": "Rota Nature - Version 10-",
-      "summary": "It is our project through which we contribute to nature and clean stagnant water environments",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-26",
-      "endDate": "2025-10-26",
-      "imageUrl": "https://spc.rotary.org/azureImages/1761659308279MjQ1YzBlZDktYjFhZC00ZDRhLWIzZWUtZTk5MTFlODBhNDA10.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=64bd37a0-f2c9-4464-b7cc-a39446faf994",
-      "partnerTypes": [
-        "Rotaract Club"
       ]
     },
     {
@@ -4638,21 +5340,6 @@
       ]
     },
     {
-      "id": "d2838781-ae08-4fb2-94c7-5444fee5d13c",
-      "title": "End Polio Now – Awareness Video Project",
-      "summary": "A short awareness video about polio and Rotary’s efforts to end it.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-24",
-      "endDate": "2025-10-24",
-      "imageUrl": "https://spc.rotary.org/azureImages/vedioPlaceHolder.png",
-      "spcUrl": "https://spc.rotary.org/project?guid=d2838781-ae08-4fb2-94c7-5444fee5d13c",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
       "id": "b9bf359b-d1f1-4814-b5ed-f192835e5eff",
       "title": "END POLIO NOW REELS VIDEO",
       "summary": "An awareness and fundraising project supporting Rotary’s global mission to eradicate polio worldwide",
@@ -4663,37 +5350,6 @@
       "endDate": "2025-10-24",
       "imageUrl": "https://spc.rotary.org/azureImages/1769034033184YzM4NzAzYjYtOWJkNS00MmIyLTkxZDktODI1YzkwOTgwMzVl0.png",
       "spcUrl": "https://spc.rotary.org/project?guid=b9bf359b-d1f1-4814-b5ed-f192835e5eff",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "f86b3e6b-66d9-4a54-98ae-e06f300e8eb7",
-      "title": "Mental Health and its effects to body health",
-      "summary": "What is mental Health? How does it effects the body health?",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-24",
-      "endDate": "2025-10-24",
-      "imageUrl": "https://spc.rotary.org/azureImages/1762031707850NmExZjgxMmYtYjcyYS00ZmQ1LWI3ZTAtZWU0YTA4MjZiNmU50.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=f86b3e6b-66d9-4a54-98ae-e06f300e8eb7",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "189dc6ff-21f2-4720-86e4-54fb3d222057",
-      "title": "United Against Polio",
-      "summary": "Initiative project uniting 18 clubs to raise awareness and promote a polio-free world.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-24",
-      "endDate": "2025-10-24",
-      "imageUrl": "https://spc.rotary.org/azureImages/1761321474765YzZjMjc5NmEtZjZkMC00YWQ4LWIzOTctZWY4MGE2NjRkZTdj0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=189dc6ff-21f2-4720-86e4-54fb3d222057",
       "partnerTypes": [
         "Rotaract Club"
       ]
@@ -4715,54 +5371,6 @@
       ]
     },
     {
-      "id": "078bb3c6-bca6-4b00-ad4e-2d07a0482f2a",
-      "title": "Meslek Vitrini 02 - Sigortacılık",
-      "summary": "A short video introducing the insurance profession.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-23",
-      "endDate": "2025-10-23",
-      "imageUrl": "https://spc.rotary.org/azureImages/1763379508111YzM4NzAzYjYtOWJkNS00MmIyLTkxZDktODI1YzkwOTgwMzVl0.png",
-      "spcUrl": "https://spc.rotary.org/project?guid=078bb3c6-bca6-4b00-ad4e-2d07a0482f2a",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "2b774e74-6867-486e-a97c-49e9074310b5",
-      "title": "OASI S.VINCENZO",
-      "summary": "OASI S.VINCENZO",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-23",
-      "endDate": "2026-06-03",
-      "imageUrl": "https://spc.rotary.org/azureImages/1780676337728ZjgzZDc0ZWYtM2EzNy00YWQ3LTkzY2YtODM5MTQ3ZWIxMDU30.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=2b774e74-6867-486e-a97c-49e9074310b5",
-      "partnerTypes": [
-        "Interact Club",
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "404bc0fa-7bb2-4207-b549-320513b2d11b",
-      "title": "Breast Cancer Awareness",
-      "summary": "We hold an open panel with our partners about breast cancer",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-22",
-      "endDate": "2025-10-22",
-      "imageUrl": "https://spc.rotary.org/azureImages/1762031264944NmExZjgxMmYtYjcyYS00ZmQ1LWI3ZTAtZWU0YTA4MjZiNmU50.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=404bc0fa-7bb2-4207-b549-320513b2d11b",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
       "id": "41df0f42-5607-4386-a156-c19329fe0218",
       "title": "Early Diagnosis and Its Importance in Breast Cance",
       "summary": "Disease Prevention and Treatment",
@@ -4773,22 +5381,6 @@
       "endDate": "2025-10-22",
       "imageUrl": "https://spc.rotary.org/azureImages/1767356913689NTMwMzQ1MGEtNDBkZS00YTljLWE1ZGItMjQwNDMxMzc4YmRk9.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=41df0f42-5607-4386-a156-c19329fe0218",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "662e3f5c-dc3e-4383-a11a-cbbd2e8ae0e0",
-      "title": "Pacchi dono natalizi Caritas",
-      "summary": "Raccolta beni alimentari e fondi",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-20",
-      "endDate": "2025-12-20",
-      "imageUrl": null,
-      "spcUrl": "https://spc.rotary.org/project?guid=662e3f5c-dc3e-4383-a11a-cbbd2e8ae0e0",
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
@@ -4822,22 +5414,6 @@
       "spcUrl": "https://spc.rotary.org/project?guid=0928e6e8-03b8-4ec1-ac52-4420edec344e",
       "partnerTypes": [
         "Rotaract Club"
-      ]
-    },
-    {
-      "id": "ec5db1f5-8a98-4c39-9ae0-d88771982a4d",
-      "title": "Anadolu'nun Çocukları Başkent'te",
-      "summary": "Students from Kahramanmaraş visited Ankara to explore Republic values and national heritage.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-18",
-      "endDate": "2025-10-18",
-      "imageUrl": "https://spc.rotary.org/azureImages/1763378867640YzM4NzAzYjYtOWJkNS00MmIyLTkxZDktODI1YzkwOTgwMzVl3.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=ec5db1f5-8a98-4c39-9ae0-d88771982a4d",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
       ]
     },
     {
@@ -4881,54 +5457,6 @@
       "endDate": "2025-10-16",
       "imageUrl": "https://spc.rotary.org/azureImages/1781729448891OTIxY2JmNzYtNzMwYS00ODk2LWE5NDUtZGEzNmRhNzA4NDQy0.png",
       "spcUrl": "https://spc.rotary.org/project?guid=cd335e3f-c2a2-48c8-9fbb-80d560637e1b",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "8b89a666-b784-4f1c-bc78-a83519635a99",
-      "title": "ROTA DİŞ",
-      "summary": "The \"Rota Diş\" Project is a social responsibility initiative aimed at improving oral health awarenes",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-16",
-      "endDate": "2025-10-16",
-      "imageUrl": "https://spc.rotary.org/azureImages/1763371352107YzM4NzAzYjYtOWJkNS00MmIyLTkxZDktODI1YzkwOTgwMzVl6.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=8b89a666-b784-4f1c-bc78-a83519635a99",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "6396b3b7-7c60-4347-8ddd-a05622d309d1",
-      "title": "INSIEME PER FAR BENE: GIORNATA COLLETTA ALIMENTARE",
-      "summary": "Per la Giornata dellaI Soci di Rotary, Rotaract, Interact e Inner Wheel per la colletta alimentare",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-15",
-      "endDate": "2025-11-15",
-      "imageUrl": "https://spc.rotary.org/azureImages/1764597706557NzlkNzQ3ZDItZTcwNy00YzBmLWE2ODUtYWRkZDA2YmM1MmMw0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=6396b3b7-7c60-4347-8ddd-a05622d309d1",
-      "partnerTypes": [
-        "Interact Club",
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "1abd192a-d3da-4461-9997-1fa72fa2a6d4",
-      "title": "Meslek Vitrini 01 - Diş Hekimliği",
-      "summary": "A short educational video introducing the dentistry profession to help young people explore career p",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-14",
-      "endDate": "2025-10-14",
-      "imageUrl": "https://spc.rotary.org/azureImages/1763379264560YzM4NzAzYjYtOWJkNS00MmIyLTkxZDktODI1YzkwOTgwMzVl0.png",
-      "spcUrl": "https://spc.rotary.org/project?guid=1abd192a-d3da-4461-9997-1fa72fa2a6d4",
       "partnerTypes": [
         "Rotaract Club"
       ]
@@ -4980,21 +5508,6 @@
       ]
     },
     {
-      "id": "ff476126-6a06-4806-8c44-8b30ef0cb980",
-      "title": "10 KASIM 10 OKUL",
-      "summary": "63 Rotaract clubs deliver 5,000 Atatürk book sets to children across Türkiye.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-11",
-      "endDate": null,
-      "imageUrl": "https://spc.rotary.org/azureImages/1765591272770YTU4MWQyNTctMWEwNS00NTExLTk2ZDItMGQxYzU5MTdiYzk50.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=ff476126-6a06-4806-8c44-8b30ef0cb980",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
       "id": "46a7bc35-46c7-47e2-9dde-230c6fe7caf8",
       "title": "7.Geleneksel Kushimoto Sokak Sanatçıları Festivali",
       "summary": "To provide funds for the oncology department through the sales made.",
@@ -5039,21 +5552,6 @@
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
-      ]
-    },
-    {
-      "id": "c35f4950-90bf-4984-b02b-cb7582cbfccb",
-      "title": "ZİÇEV FALEZ EL ELE KALEİÇİ FESTİVALİ",
-      "summary": "Our project created an inclusive, art-centered space at the Kaleiçi Festival in collaboration with Z",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-10",
-      "endDate": "2025-10-10",
-      "imageUrl": "https://spc.rotary.org/azureImages/1764532369103YTU4MWQyNTctMWEwNS00NTExLTk2ZDItMGQxYzU5MTdiYzk50.JPG",
-      "spcUrl": "https://spc.rotary.org/project?guid=c35f4950-90bf-4984-b02b-cb7582cbfccb",
-      "partnerTypes": [
-        "Rotaract Club"
       ]
     },
     {
@@ -5123,21 +5621,6 @@
       ]
     },
     {
-      "id": "b7629856-eb93-48ca-8786-9c2db29974c9",
-      "title": "YEŞEREN UMUTLAR PROJESİ",
-      "summary": "BU YIL 10 KASIMDA ATAMIZI, TÜRKİYENİN HER KÖŞESİNDEN ROTARACTLARLA FİDAN DİKEREK ANIYORUZ.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-09",
-      "endDate": "2025-10-11",
-      "imageUrl": "https://spc.rotary.org/azureImages/1764401925859NjAwM2I0NDUtYWQ3ZC00NzM5LTk2OTMtOGRlYTk3N2UxYzcy0.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=b7629856-eb93-48ca-8786-9c2db29974c9",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
       "id": "8f14bc06-48ea-4266-9979-2ca9a3a3d2c0",
       "title": "2° torneo di SANTA MARIA",
       "summary": "Rotary e Rotaract hanno organizzato un torneo di padel per la raccolta fondi 'END POLIO NOW'",
@@ -5165,22 +5648,6 @@
       "spcUrl": "https://spc.rotary.org/project?guid=ab200e24-0f07-4d82-bc47-42edbb34214d",
       "partnerTypes": [
         "Rotaract Club"
-      ]
-    },
-    {
-      "id": "39059e7f-1417-421c-9b96-84556bf9d316",
-      "title": "Rotary Alumni Day",
-      "summary": "On Rotary Alumni Day, we brought together clubs and those who want to become Rotarians.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-05",
-      "endDate": "2025-10-05",
-      "imageUrl": "https://spc.rotary.org/azureImages/1759958222552M2E4MDY5MjgtMWRhNC00MTBiLWE5MTgtNmI2YjA1MDkwMWE10.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=39059e7f-1417-421c-9b96-84556bf9d316",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
       ]
     },
     {
@@ -5217,22 +5684,6 @@
       ]
     },
     {
-      "id": "7385a535-c04d-4871-8afe-c93fa2477b9f",
-      "title": "Extinction of species and environmental problems",
-      "summary": "Informing young population about the pollution, water crisis and extinction of some species",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-02",
-      "endDate": "2025-10-02",
-      "imageUrl": "https://spc.rotary.org/azureImages/1759834570564NmExZjgxMmYtYjcyYS00ZmQ1LWI3ZTAtZWU0YTA4MjZiNmU54.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=7385a535-c04d-4871-8afe-c93fa2477b9f",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
       "id": "91903cb7-74c4-4ed1-8d85-ad70e8e5f789",
       "title": "Not a Depleting World, but a Renewing One",
       "summary": "Protecting and Supporting the Environment",
@@ -5249,21 +5700,6 @@
       ]
     },
     {
-      "id": "01647b80-3e57-4b93-8577-bd2648a3315c",
-      "title": "Rota Kitchen",
-      "summary": "Rota Kitchen is an international cultural exchange project that brings Rotaract clubs together.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-02",
-      "endDate": null,
-      "imageUrl": "https://spc.rotary.org/azureImages/vedioPlaceHolder.png",
-      "spcUrl": "https://spc.rotary.org/project?guid=01647b80-3e57-4b93-8577-bd2648a3315c",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
       "id": "45e62833-1f27-4636-8dff-5789cd102387",
       "title": "A Book, A Smile",
       "summary": "On October 1, 2025, as the Adana Çukurova Rotaract Club, we donated books to the Retirement Home Rec",
@@ -5276,22 +5712,6 @@
       "spcUrl": "https://spc.rotary.org/project?guid=45e62833-1f27-4636-8dff-5789cd102387",
       "partnerTypes": [
         "Rotaract Club"
-      ]
-    },
-    {
-      "id": "0f3c3bd4-fccd-4645-98cc-4468554d7946",
-      "title": "Casa Dolce - Casa Cambiagio",
-      "summary": "Un laboratorio di cucina, rivolto alle comunità educative per minori",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-01",
-      "endDate": "2026-06-08",
-      "imageUrl": "https://spc.rotary.org/azureImages/1767008285469NWM2NTY3N2EtOGI5MC00YWE1LTg3ZjMtNjQ0YTg2ZWQ5Yzgy3.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=0f3c3bd4-fccd-4645-98cc-4468554d7946",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
       ]
     },
     {
@@ -5360,23 +5780,6 @@
       ]
     },
     {
-      "id": "fa8185ad-09b2-4f5b-8dff-c4dbb8b1133c",
-      "title": "Memoria e Dignità",
-      "summary": "Il Metodo Montessori per una Cura non Formacologica delle Demenze",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-09-30",
-      "endDate": null,
-      "imageUrl": "https://spc.rotary.org/azureImages/1768600614276YWI2OWYyYzctMDY2ZS00MTI0LWI3MzQtOTViNTc5ZWVmNDcw0.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=fa8185ad-09b2-4f5b-8dff-c4dbb8b1133c",
-      "partnerTypes": [
-        "Interact Club",
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
       "id": "223d3977-6dfa-4017-aaf6-0b29eaa7a316",
       "title": "10th Traditional Hit the Pedal",
       "summary": "10th Traditional Pedal for the Planet cycling event at the Bostanli coastline",
@@ -5432,21 +5835,6 @@
       "endDate": "2025-09-27",
       "imageUrl": "https://spc.rotary.org/azureImages/1764675871898ZGE0OTZmYzItZWQzNS00ODMxLWI3YjEtMjI1MTc5ODJlMWM20.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=e3d1dc65-db4d-4722-afa7-b125143d8b5d",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "893deb6b-998e-4737-9adb-93adc311933a",
-      "title": "May Your Life Be as Light as a Feather 3: Autism",
-      "summary": "We built cat houses with children with autism and placed them on the streets.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-09-26",
-      "endDate": "2025-11-29",
-      "imageUrl": "https://spc.rotary.org/azureImages/1765007950106NTVhMjBhMDgtN2ZhZS00ZTAwLWExMGUtZTUxZmRhMTE1MDA38.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=893deb6b-998e-4737-9adb-93adc311933a",
       "partnerTypes": [
         "Rotaract Club"
       ]
@@ -5512,21 +5900,6 @@
       ]
     },
     {
-      "id": "4ba2aa59-f5e8-45c6-a7f8-b765c2d432db",
-      "title": "Konuşmak İçin Kalbimiz Yeter",
-      "summary": "Our awareness project during the International Week of the Deaf, Sept 23–29",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-09-23",
-      "endDate": "2025-09-29",
-      "imageUrl": "https://spc.rotary.org/azureImages/1759171390172MjQ1YzBlZDktYjFhZC00ZDRhLWIzZWUtZTk5MTFlODBhNDA10.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=4ba2aa59-f5e8-45c6-a7f8-b765c2d432db",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
       "id": "2e2c1085-0633-44db-9a9c-f26c74ae4b75",
       "title": "Pozitif Barış ve Farkındalık Söyleşisi",
       "summary": "We discussed peace, the diversity of peace, awareness, and especially positive peace.",
@@ -5539,22 +5912,6 @@
       "spcUrl": "https://spc.rotary.org/project?guid=2e2c1085-0633-44db-9a9c-f26c74ae4b75",
       "partnerTypes": [
         "Rotaract Club"
-      ]
-    },
-    {
-      "id": "92a85813-d2ff-4763-993e-1c309a316580",
-      "title": "17. TOPHANE'DEN MUDANYA'YA BİSİKLET TURU",
-      "summary": "Pedallar Dönüyor, İyilik Büyüyor !",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-09-21",
-      "endDate": "2025-09-21",
-      "imageUrl": "https://spc.rotary.org/azureImages/1765274541969MDI2OTk0MjItMTg4MS00MWIwLTgwNzAtMDA5ZGRiZjk5ZTE40.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=92a85813-d2ff-4763-993e-1c309a316580",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
       ]
     },
     {
@@ -5620,22 +5977,6 @@
       ]
     },
     {
-      "id": "a52b3190-5cfa-4016-af92-560693174595",
-      "title": "Vela per tutti",
-      "summary": "Donare a persone con disabilità la possibilità di timonare una barca a vela",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-09-20",
-      "endDate": "2025-09-20",
-      "imageUrl": "https://spc.rotary.org/azureImages/1771625692885ZGM2ZDZlZTItYTZhNC00MmE4LTg3MzMtNGI5OTVmMGFkMjgw0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=a52b3190-5cfa-4016-af92-560693174595",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
       "id": "36a5044e-1452-4468-8803-cfd69b3471d3",
       "title": "Formazione e raccolta fondi",
       "summary": "Formazione soci e raccolta fondi",
@@ -5648,22 +5989,6 @@
       "spcUrl": "https://spc.rotary.org/project?guid=36a5044e-1452-4468-8803-cfd69b3471d3",
       "partnerTypes": [
         "Interact Club",
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "5dfbb557-d822-4d43-af33-2a519d81b94b",
-      "title": "ROTARACT KAYNAŞMA GÜNÜ",
-      "summary": "Rotary Rotaract Interact Kaynaşma Günü",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-09-19",
-      "endDate": "2025-09-19",
-      "imageUrl": "https://spc.rotary.org/azureImages/1761302860064YzQ0ZDczZmMtMjkxZS00ZTdjLTgxZmItMzlkYzNmNTE2NWMy0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=5dfbb557-d822-4d43-af33-2a519d81b94b",
-      "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
       ]
@@ -5747,69 +6072,6 @@
       ]
     },
     {
-      "id": "aa603e3a-29c0-4d71-ab68-e0f0b5ab80f5",
-      "title": "Let’s Plant Kindness, Unite in the Future",
-      "summary": "Its purpose is to contribute to nature after the fires in our country and to create environmental aw",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-09-13",
-      "endDate": null,
-      "imageUrl": "https://spc.rotary.org/azureImages/1763658392913OTJiNWYzYmQtY2QzNC00MGNmLWE3ZDAtZWZmYzJhNWIzZjhi0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=aa603e3a-29c0-4d71-ab68-e0f0b5ab80f5",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "7133af5b-c2b6-4fe0-8d10-5bb31047ce3a",
-      "title": "One Meal from You",
-      "summary": "We donated 600 kg of dog food to HEPAD using the proceeds from our joint event.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-09-13",
-      "endDate": "2025-09-13",
-      "imageUrl": "https://spc.rotary.org/azureImages/1763624493085Mzg5ZjQ0YzMtNjUzZS00Y2E4LTkzY2ItOWU2NTQ5YTI3ZDFl1.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=7133af5b-c2b6-4fe0-8d10-5bb31047ce3a",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "c8b14dca-e8b1-4c4b-99b1-de308bcb0aa3",
-      "title": "Primo HappyCamp della Pace",
-      "summary": "Un’esperienza di inclusione, amicizia e pace per giovani, famiglie e volontari del territorio",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-09-11",
-      "endDate": "2025-09-14",
-      "imageUrl": "https://spc.rotary.org/azureImages/1767981999262MzY1NmE2YzUtMjM2ZS00ZDBhLWJiOTAtZTg5MjY4NDczZjBl4.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=c8b14dca-e8b1-4c4b-99b1-de308bcb0aa3",
-      "partnerTypes": [
-        "Interact Club",
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "7e982fa9-2852-4bf2-94a6-1bffe8af261a",
-      "title": "TORNEO DI BURRACO SOLIDALE",
-      "summary": "Raccolta fondi per Rotary Campus Abruzzo 2026",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-09-11",
-      "endDate": "2025-09-11",
-      "imageUrl": "https://spc.rotary.org/azureImages/1768722036149NzA4NTBlZjgtNzJjYy00ZDVlLWE0MDUtM2RiNDUxMzc1MmE10.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=7e982fa9-2852-4bf2-94a6-1bffe8af261a",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
       "id": "f38836b0-0d2c-4e59-bd96-85198c1b3e11",
       "title": "2025-2026: RYLA Junior Provincia di BELLUNO",
       "summary": "Percorso educativo formativo per studenti delle scuole medie superiori",
@@ -5871,21 +6133,6 @@
         "Interact Club",
         "Rotaract Club",
         "Rotary Club"
-      ]
-    },
-    {
-      "id": "0b8e5337-568d-4567-b654-140804d0b021",
-      "title": "Literacy Awareness",
-      "summary": "As the Manhattan NYC and Konak Rotaract Clubs, we carried out a social media campaign to raise liter",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-09-08",
-      "endDate": "2025-09-08",
-      "imageUrl": "https://spc.rotary.org/azureImages/1759915054439ZThhMzU1MmEtMzAwNy00NTc1LTgyZDMtMmExOGMwYjVlNDRl2.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=0b8e5337-568d-4567-b654-140804d0b021",
-      "partnerTypes": [
-        "Rotaract Club"
       ]
     },
     {
@@ -5981,22 +6228,6 @@
       ]
     },
     {
-      "id": "dd4053f1-944a-4798-b448-724cb259998e",
-      "title": "Incontro con S.E.R. Monsignor Corrado Lorefice.",
-      "summary": "SERVIZIO E SFIDA EDUCATIVA PER LE NUOVE GENERAZIONI-Mons. C. Lorefice Incontra i RR.CC Area Panormus",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-09-01",
-      "endDate": "2026-02-26",
-      "imageUrl": "https://spc.rotary.org/azureImages/1771437352070NmYxNTliNWUtZGM3Ny00MGU1LWFmNTEtYzFmNWQ3MjgyZTBh0.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=dd4053f1-944a-4798-b448-724cb259998e",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
       "id": "0e8bf74e-e57e-4179-95c0-ff53db06c8bb",
       "title": "Premio Firenze 2026",
       "summary": "premio ad artisti emergenti nelle arti figurative e letterarie. Siamo sponsor storici.",
@@ -6042,36 +6273,6 @@
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
-      ]
-    },
-    {
-      "id": "dc01418b-9118-41c3-b865-31493a2308fc",
-      "title": "Set Sail for Nature Project",
-      "summary": "Set Sail for Nature is a collaborative environmental initiative focused on cleaning Mogan Lake.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-08-31",
-      "endDate": "2025-08-31",
-      "imageUrl": "https://spc.rotary.org/azureImages/1763580063879NGRmOWYyYTMtMjVmNS00YWM3LTk2MmQtNTdjYTVmNTk3MmIx0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=dc01418b-9118-41c3-b865-31493a2308fc",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "50cb80c4-8494-4777-bb0f-ae118b6dc7f2",
-      "title": "Rotaract Disaster Awareness",
-      "summary": "Digital project raising disaster awareness through posts by Rotaract Club of Gaziantep Alleben",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-08-30",
-      "endDate": null,
-      "imageUrl": "https://spc.rotary.org/azureImages/1761131881027ODM5MzM3YTYtYmJkNS00OTlkLWFjNjgtNzE0M2ExZjk1YTI10.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=50cb80c4-8494-4777-bb0f-ae118b6dc7f2",
-      "partnerTypes": [
-        "Rotaract Club"
       ]
     },
     {
@@ -6147,22 +6348,6 @@
       "endDate": "2025-08-31",
       "imageUrl": "https://spc.rotary.org/azureImages/1775120176626NTVhMjBhMDgtN2ZhZS00ZTAwLWExMGUtZTUxZmRhMTE1MDA33.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=27805e44-5e75-454f-8157-7cd2cf10b9d8",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "fbabc070-a274-4920-b266-ed8a67bae7ea",
-      "title": "ATAŞEHİR RTC SANAT TERAPİSİ",
-      "summary": "Ataşehir Rotaract Kulübü Sanat Terapisi Etkinliği",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-08-23",
-      "endDate": "2025-08-23",
-      "imageUrl": "https://spc.rotary.org/azureImages/1761302310188YzQ0ZDczZmMtMjkxZS00ZTdjLTgxZmItMzlkYzNmNTE2NWMy0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=fbabc070-a274-4920-b266-ed8a67bae7ea",
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
@@ -6277,21 +6462,6 @@
       ]
     },
     {
-      "id": "55b68814-a7f0-4940-b330-8d7c0428d810",
-      "title": "ROTAORYANTASYON",
-      "summary": "Our in-club training seminar is an interactive learning program designed to help members better unde",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-08-08",
-      "endDate": "2025-10-08",
-      "imageUrl": "https://spc.rotary.org/azureImages/1764531456360YTU4MWQyNTctMWEwNS00NTExLTk2ZDItMGQxYzU5MTdiYzk50.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=55b68814-a7f0-4940-b330-8d7c0428d810",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
       "id": "2b54b92f-882a-448b-bdd6-013858d2ade5",
       "title": "Nursing Home Visit",
       "summary": "a visit to and taking care of the elderly of Hekimoğlu Nursing Home by Rotaract Club of Izmir",
@@ -6340,22 +6510,6 @@
       ]
     },
     {
-      "id": "62159ac0-cac0-4ec7-8246-c0364631c570",
-      "title": "Atıkbank",
-      "summary": "Çevreyi korumak için geri dönüşebilir atıkların toplanması",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-07-30",
-      "endDate": "2025-12-03",
-      "imageUrl": "https://spc.rotary.org/azureImages/1764956766387YzZmYmU1YTItNmQ5MC00YWYyLWI0MWEtZTdmZjQ0OTNjODMw1.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=62159ac0-cac0-4ec7-8246-c0364631c570",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
       "id": "e154c597-feba-4d90-89ca-d17d38153b9f",
       "title": "Our Neighborhood: Maternal and Child Health Kits",
       "summary": "Maternal and Child Health Kits distribution in Cennetçeşme in scope of \"Our Neighborhood\"",
@@ -6381,52 +6535,6 @@
       "endDate": null,
       "imageUrl": null,
       "spcUrl": "https://spc.rotary.org/project?guid=7155864a-93b7-4c0b-95da-c2da2c140b10",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "b3ea68d8-f1f2-4632-ba47-66648fe82e40",
-      "title": "Caretta Carettaların İlk Adımları",
-      "summary": "Ensure that the Caretta Caretta's reach the sea safely",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-07-26",
-      "endDate": "2025-07-26",
-      "imageUrl": "https://spc.rotary.org/azureImages/1764965429961ZmYxYjRlZjgtZjg4Yy00NDllLThkOTktOTBjOTQ0Mzc2NmZl0.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=b3ea68d8-f1f2-4632-ba47-66648fe82e40",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "34c139bb-cdc2-4f8a-aedb-11b41477b4ed",
-      "title": "Health Inside",
-      "summary": "A collaborative project promoting healthy eating habits in children and their families through educa",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-07-24",
-      "endDate": "2025-07-24",
-      "imageUrl": "https://spc.rotary.org/azureImages/1759851236209NjIwMDQyZTQtMzBiMi00MDllLTgwODUtNTJhMzY4ODVhZTBj0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=34c139bb-cdc2-4f8a-aedb-11b41477b4ed",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "2bc13cca-2938-4bb4-b19d-140f82efc69c",
-      "title": "Ses Verenler",
-      "summary": "We published our \"Ses Verenler\" video project to support press workers during Press Day.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-07-24",
-      "endDate": "2025-07-24",
-      "imageUrl": "https://spc.rotary.org/azureImages/vedioPlaceHolder.png",
-      "spcUrl": "https://spc.rotary.org/project?guid=2bc13cca-2938-4bb4-b19d-140f82efc69c",
       "partnerTypes": [
         "Rotaract Club"
       ]
@@ -6495,36 +6603,6 @@
       ]
     },
     {
-      "id": "69860e31-e929-44cb-bdd7-4fb841238246",
-      "title": "TOUCHING BEYOND DREAMS",
-      "summary": "Inclusive sports classroom supporting sensory and physical development for special needs children.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-07-16",
-      "endDate": "2025-12-03",
-      "imageUrl": "https://spc.rotary.org/azureImages/1764870515367YmYxMzA0MTYtOTFlYy00Y2EyLWJmZGEtMWI4NGQ3NjU3NDE19.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=69860e31-e929-44cb-bdd7-4fb841238246",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "ce5cd2e4-4990-496d-b46d-ee97b7eaca3f",
-      "title": "United for Mothers and Babies",
-      "summary": "Newborn support packages distributed locally by four Rotaract clubs to mothers in need.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-07-15",
-      "endDate": "2025-08-06",
-      "imageUrl": "https://spc.rotary.org/azureImages/1764771150793ZTU1NDE2OGMtMWZkMy00MzBlLWFiN2MtMDhhYTk1ZGNhNWVj7.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=ce5cd2e4-4990-496d-b46d-ee97b7eaca3f",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
       "id": "59d4b7fa-3f3d-4aab-94ad-32c849282313",
       "title": "Scacco al Re ... una sfida per la legalità",
       "summary": "Inserimento giovani delle comunità gestite dai Servizi Sociali presso Tribunale Minori",
@@ -6556,78 +6634,12 @@
       ]
     },
     {
-      "id": "ca843823-1cd7-4832-8b48-89239fa943ca",
-      "title": "İzmirin Dağlarında Çiçekler Yeniden Açacak",
-      "summary": "In-Kind Assistance to the Region Due to the Fire Disaster",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-07-09",
-      "endDate": "2025-07-09",
-      "imageUrl": "https://spc.rotary.org/azureImages/1758737097852MjQ1YzBlZDktYjFhZC00ZDRhLWIzZWUtZTk5MTFlODBhNDA10.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=ca843823-1cd7-4832-8b48-89239fa943ca",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "7cd98bee-a767-489a-846f-b65146509017",
-      "title": "Innamorata di Vita",
-      "summary": "Prevenzione del tumore al seno e sostegno alle donne interessate.",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-07-07",
-      "endDate": "2026-05-28",
-      "imageUrl": null,
-      "spcUrl": "https://spc.rotary.org/project?guid=7cd98bee-a767-489a-846f-b65146509017",
-      "partnerTypes": [
-        "Interact Club",
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "02298a12-bfc2-4a2e-9bf3-32aad31c0cf9",
-      "title": "“Periplum”. The plastic cleaning kayak challenge",
-      "summary": "Circumnavigazione sostenibile della Sicilia.",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-07-05",
-      "endDate": "2025-07-05",
-      "imageUrl": "https://spc.rotary.org/azureImages/1764318695789ZmQ0OTA4ODMtNGU5ZC00MDJkLWIzNDItOWU4MTBiMmFlZmI12.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=02298a12-bfc2-4a2e-9bf3-32aad31c0cf9",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "a467875f-44bb-42cf-b255-b7720a4f9292",
-      "title": "Unisciti al branco",
-      "summary": "Partecipa all'evento e salva un cane",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-07-04",
-      "endDate": "2025-09-30",
-      "imageUrl": "https://spc.rotary.org/azureImages/1769885573021ZDI4MmMxNGUtZDU0OC00M2E4LWFlYmQtM2U1ZWExNTlkNjBi0.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=a467875f-44bb-42cf-b255-b7720a4f9292",
-      "partnerTypes": [
-        "Interact Club",
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
       "id": "32885de5-91f7-452b-84f4-08ba1321b08f",
       "title": "\"Non ti scordar di Te\"",
       "summary": "Sostegno alla ricerca scientifica e lotta alla Malattia di Alzheimer",
       "country": "Italy",
       "city": null,
-      "status": "Club Actions",
+      "status": "Service Projects",
       "startDate": "2025-07-01",
       "endDate": null,
       "imageUrl": "https://spc.rotary.org/azureImages/1777013107508ZDAwNDhhNDYtNWFlOS00Njc3LWFmMDEtNzU0ZjhhOWM2Yzk10.jpeg",
@@ -6750,22 +6762,6 @@
       ]
     },
     {
-      "id": "af99d011-5009-4e60-9fd8-1c703950a91c",
-      "title": "Non parlarmi, non ti sento",
-      "summary": "Campagna di sensibilizzazione per i sordi e aperitivo silenzioso in lingua dei segni",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-07-01",
-      "endDate": null,
-      "imageUrl": null,
-      "spcUrl": "https://spc.rotary.org/project?guid=af99d011-5009-4e60-9fd8-1c703950a91c",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
       "id": "8a78ebee-d9b1-4269-8bf5-d2dc6b6389c9",
       "title": "Prevenzione della dispersione scolastica",
       "summary": "Potenziamento dei servizi di orientamento rivolti a studenti, genitori e docenti.",
@@ -6776,22 +6772,6 @@
       "endDate": "2026-06-30",
       "imageUrl": "https://spc.rotary.org/azureImages/1783619196575M2M4NDQ4NGYtZjFmNi00YjE2LTgyZDctYzBiNGQxYmRhMzQ50.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=8a78ebee-d9b1-4269-8bf5-d2dc6b6389c9",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "11e23c25-6a7b-463a-b5fa-39d7bcb216f4",
-      "title": "PREVENZIONE SECONDARIA DIABETE DI TIPO 2 2025-26",
-      "summary": "PREVENZIONE SECONDARIA DEL DIABETE DI TIPO 2 NELLE POPOLAZIONI IMMIGRATE NELLA PROVINCIA DI PALERMO",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-07-01",
-      "endDate": "2026-06-07",
-      "imageUrl": "https://spc.rotary.org/azureImages/1781200215125MzQ5Mzg2YTEtYzc5Yy00ZTQ2LWJhNDctMzMxNmI1NGIwYTM00.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=11e23c25-6a7b-463a-b5fa-39d7bcb216f4",
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
@@ -7045,6 +7025,21 @@
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
+      ]
+    },
+    {
+      "id": "ffb167ed-3787-4333-aa65-32b94445af8c",
+      "title": "CASA DI LEDA",
+      "summary": "un po del nostro tempo per regalare un sorriso",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2025-04-01",
+      "endDate": null,
+      "imageUrl": "https://spc.rotary.org/azureImages/1795684202574OTJiNzk2OWQtODhlOS00ZDk0LWIwMWUtMWIyODFhMWZkNDdl0.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=ffb167ed-3787-4333-aa65-32b94445af8c",
+      "partnerTypes": [
+        "Rotaract Club"
       ]
     },
     {
@@ -8007,6 +8002,7 @@
       "imageUrl": "https://spc.rotary.org/azureImages/1722862943321MjlkNGU3NzMtZmE1Yi00MDUyLTg1NDItYWE3OTg5YTVmZDZj9.jpg",
       "spcUrl": "https://spc.rotary.org/project?guid=5edb95e5-dfcc-4f6e-aec3-6aaf82301b5b",
       "partnerTypes": [
+        "Other",
         "Rotaract Club",
         "Rotary Club"
       ]
@@ -8876,6 +8872,22 @@
       ]
     },
     {
+      "id": "53174ab9-d38e-4f2d-ac23-1603d8e39b0d",
+      "title": "Support of the Primary School of Acharnes",
+      "summary": "Support of the 6th and 12th Primary School of Acharnon, Greece.",
+      "country": "Greece",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2022-09-01",
+      "endDate": "2022-10-11",
+      "imageUrl": null,
+      "spcUrl": "https://spc.rotary.org/project?guid=53174ab9-d38e-4f2d-ac23-1603d8e39b0d",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
       "id": "97e9a8fb-37d7-49f7-9358-3ee024c7fbcb",
       "title": "Together for Ukraine",
       "summary": "We joined forces with our district and 39 clubs to donate beds to an orphanage in Dynyshy (Ukraine)",
@@ -9594,21 +9606,6 @@
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
-      ]
-    },
-    {
-      "id": "d9c4c9c2-0965-4995-9c22-fe5a915b30be",
-      "title": "Santa for Pedemontana",
-      "summary": "Raccolta fondi per l'acquisto di attrezzature di soccorso medico per Pedemontana Emergenza ODV",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2020-09-01",
-      "endDate": null,
-      "imageUrl": "https://spc.rotary.org/azureImages/1770216092218ODk4OGU2YmQtYjdiNC00YTVhLWI5MzItMGJjZmVjMWE0ZTU21.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=d9c4c9c2-0965-4995-9c22-fe5a915b30be",
-      "partnerTypes": [
-        "Rotaract Club"
       ]
     },
     {
@@ -10543,21 +10540,6 @@
         "Interact Club",
         "Rotaract Club",
         "Rotary Club"
-      ]
-    },
-    {
-      "id": "8e420cca-f16f-45dd-8660-49924af324f6",
-      "title": "Black Dinner",
-      "summary": "to raise awareness about visually impaired people",
-      "country": "Turkey",
-      "city": null,
-      "status": "Service Projects",
-      "startDate": "2019-09-19",
-      "endDate": "2025-09-19",
-      "imageUrl": "https://spc.rotary.org/azureImages/1760183082772ZmE5MWNlYTUtZjJiZS00YzZhLWE4ZGMtMDJjNTBmNTQxNDgx0.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=8e420cca-f16f-45dd-8660-49924af324f6",
-      "partnerTypes": [
-        "Rotaract Club"
       ]
     },
     {
@@ -17476,6 +17458,22 @@
       ]
     },
     {
+      "id": "d31a5ead-fb17-4ddd-96d3-ea41e5fc00f6",
+      "title": "CAMPANIA IN RETE",
+      "summary": "Un Territorio, tanti Club, un'unica Missione",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": null,
+      "endDate": null,
+      "imageUrl": null,
+      "spcUrl": "https://spc.rotary.org/project?guid=d31a5ead-fb17-4ddd-96d3-ea41e5fc00f6",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
       "id": "6957f51f-80a1-46f1-9384-683e43b6e7fd",
       "title": "Enseñemos, integremos y compartamos",
       "summary": "Clases de español a refugiados ucranianos en Tenerife",
@@ -17487,6 +17485,22 @@
       "imageUrl": null,
       "spcUrl": "https://spc.rotary.org/project?guid=6957f51f-80a1-46f1-9384-683e43b6e7fd",
       "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "9004c525-556e-4c3c-8173-e9133d1cde52",
+      "title": "Every Tree, A Woman's Memory",
+      "summary": "Planting trees in memory of women who lost their lives to gender-based violence.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": null,
+      "endDate": null,
+      "imageUrl": "https://spc.rotary.org/azureImages/1796044761418OTU5NjQ5ODUtNDUyMy00MjI5LWE0MWItNmRhNWE1ODc1N2Q40.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=9004c525-556e-4c3c-8173-e9133d1cde52",
+      "partnerTypes": [
+        "Other",
         "Rotaract Club"
       ]
     },
@@ -17518,6 +17532,22 @@
       "spcUrl": "https://spc.rotary.org/project?guid=255917e9-7f8a-4b2e-93c9-85b5803e2a88",
       "partnerTypes": [
         "Rotaract Club"
+      ]
+    },
+    {
+      "id": "8642c10c-b7ed-4edb-ab78-0cd4f39d7935",
+      "title": "osteoporosi prevenzione e cura",
+      "summary": "osteoporosi un problema diffuso da non sottovalutare",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": null,
+      "endDate": null,
+      "imageUrl": "https://spc.rotary.org/azureImages/1793129370217NjU1NTU5MTYtNWNlZC00Y2VkLWJiM2ItNGM3MWRmYWZjODA10.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=8642c10c-b7ed-4edb-ab78-0cd4f39d7935",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
       ]
     },
     {
@@ -17554,6 +17584,22 @@
       ]
     },
     {
+      "id": "e4a06d42-560d-4189-a3bd-24affc197365",
+      "title": "SALUTE IN PRIMO PIANO",
+      "summary": "Prevenzione del Cancro del Cavo Orale da HPV",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": null,
+      "endDate": null,
+      "imageUrl": null,
+      "spcUrl": "https://spc.rotary.org/project?guid=e4a06d42-560d-4189-a3bd-24affc197365",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
       "id": "13f79318-b8ac-4c49-b007-dd48316a1d8b",
       "title": "Self-employment for people over 50-Autoempleo 50+",
       "summary": "Create employment for long-term unemployed people over 50 yrs,in collaboration with the city council",
@@ -17570,18 +17616,35 @@
       ]
     },
     {
-      "id": "d09949e9-c40f-47cd-88fc-f03cc4b5a3c6",
-      "title": "Unite for Nature",
-      "summary": "Changing our daily habits with a sustainable and eco-friendly alternative.",
-      "country": "Turkey",
+      "id": "22877611-1896-4f34-bcc0-586cc9689a93",
+      "title": "SPORT SENZA BARRIERE",
+      "summary": "L’obiettivo è realizzare, un campo sportivo polifunzionale anche per altre attività ludiche.",
+      "country": "Italy",
       "city": null,
-      "status": "Club Actions",
+      "status": "Service Projects",
       "startDate": null,
       "endDate": null,
-      "imageUrl": "https://spc.rotary.org/azureImages/1759999136533MTZkYmQ3MjktNTMxZi00OWEwLWI0MDAtODRlMGVlODk2YzYz0.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=d09949e9-c40f-47cd-88fc-f03cc4b5a3c6",
+      "imageUrl": "https://spc.rotary.org/azureImages/1793365589435ZDY3ODUwNTctMTBkYy00OTQwLTk1OTgtNzc4NDdkOWVmYmQ20.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=22877611-1896-4f34-bcc0-586cc9689a93",
       "partnerTypes": [
-        "Rotaract Club"
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "b42e3707-b0aa-4d36-b7c0-4f7b7f7da12a",
+      "title": "Uso consapevole dell'acqua D2032 a.r.26/27",
+      "summary": "Ridurre il consumo idrico promuovendo una cultura della sostenibilità",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": null,
+      "endDate": null,
+      "imageUrl": "https://spc.rotary.org/azureImages/1779976106191YWQwY2ZlM2MtYWZmZS00ZmU3LTg5ZjQtMjljOTMzOTI2MDk40.png",
+      "spcUrl": "https://spc.rotary.org/project?guid=b42e3707-b0aa-4d36-b7c0-4f7b7f7da12a",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
       ]
     },
     {
