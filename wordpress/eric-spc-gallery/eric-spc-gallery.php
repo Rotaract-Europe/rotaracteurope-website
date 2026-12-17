@@ -132,6 +132,9 @@ function eric_spc_render() {
         <a href="https://spc.rotary.org/serviceinitiatives">Service Project Center</a>.
         Clubs publish these listings themselves. This page mirrors them and refreshes once a day.
       </p>
+      <p class="eric-spc__add">
+        <a class="eric-spc__button" href="https://spc.rotary.org/addProject">Add your project</a>
+      </p>
       <?php if ($fetched) : ?>
         <p class="eric-spc__meta">Snapshot from <?php echo esc_html($fetched); ?> UTC.</p>
       <?php endif; ?>
@@ -179,6 +182,8 @@ function eric_spc_render() {
     <style>
       .eric-spc { font-family: "Open Sans", Arial, sans-serif; color: #1c191b; }
       .eric-spc__intro { max-width: 72ch; }
+      .eric-spc__button { display: inline-block; background: #d41367; color: #fff !important; font-weight: 700; text-decoration: none; padding: 12px 18px; }
+      .eric-spc__button:hover { background: #9d0e4c; }
       .eric-spc__meta { color: #5f5860; font-size: 14px; }
       .eric-spc__filters { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; margin: 0 0 20px; padding: 14px 0; border-top: 1px solid #eadfe3; border-bottom: 1px solid #eadfe3; }
       .eric-spc__filters label { font-size: 13px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
