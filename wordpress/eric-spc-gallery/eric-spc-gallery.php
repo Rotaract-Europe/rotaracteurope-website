@@ -127,11 +127,6 @@ function eric_spc_render() {
     ob_start();
     ?>
     <div class="eric-spc">
-      <p class="eric-spc__intro">
-        <?php echo esc_html(number_format_i18n($count)); ?> projects with a Rotaract club as partner, from European countries in Rotary's
-        <a href="https://spc.rotary.org/serviceinitiatives">Service Project Center</a>.
-        Clubs publish these listings themselves. This page mirrors them and refreshes once a day.
-      </p>
       <p class="eric-spc__add">
         <a class="eric-spc__button" href="https://spc.rotary.org/addProject">Add your project</a>
       </p>
