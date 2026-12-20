@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T10:44:17.095Z",
+  "fetchedAt": "2026-12-20T10:47:44.351Z",
   "source": "https://spc.rotary.org/apiNew/Search",
   "countryCount": 47,
   "projectCount": 1131,
@@ -54,6 +54,21 @@
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
+      ]
+    },
+    {
+      "id": "00488a48-5754-485f-a129-9cd6f97d8183",
+      "title": "Every Trace Is a Voice, Every Woman a Force",
+      "summary": "Türkiye and Egypt unite through Rotaract to raise one voice against violence toward women.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-11-25",
+      "endDate": "2026-11-26",
+      "imageUrl": "https://spc.rotary.org/azureImages/1797681841004NjhjM2QwY2ItODg5My00ZDY4LTlkMmUtMDNmMjhjOTllZjkx0.png",
+      "spcUrl": "https://spc.rotary.org/project?guid=00488a48-5754-485f-a129-9cd6f97d8183",
+      "partnerTypes": [
+        "Rotaract Club"
       ]
     },
     {
@@ -4498,21 +4513,6 @@
       "endDate": "2025-12-20",
       "imageUrl": "https://spc.rotary.org/azureImages/1779720226253YTM2MzhlYTItOTEwMi00N2I0LTk0NGYtN2JkYWFjNjIzNTZl0.png",
       "spcUrl": "https://spc.rotary.org/project?guid=897a1fc7-cab5-436d-b90e-fdec08b04d5f",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "7ed7cc52-d778-44d9-91ee-b83930011239",
-      "title": "Tando Mama",
-      "summary": "Tando Mama supports stray animals through food stands while contributing to the fight to end polio",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-12-13",
-      "endDate": "2025-12-14",
-      "imageUrl": "https://spc.rotary.org/azureImages/1766935011249YzZjMjc5NmEtZjZkMC00YWQ4LWIzOTctZWY4MGE2NjRkZTdj0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=7ed7cc52-d778-44d9-91ee-b83930011239",
       "partnerTypes": [
         "Rotaract Club"
       ]
