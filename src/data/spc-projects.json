@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T10:47:44.351Z",
+  "fetchedAt": "2026-12-21T12:55:25.764Z",
   "source": "https://spc.rotary.org/apiNew/Search",
   "countryCount": 47,
   "projectCount": 1131,
@@ -716,8 +716,8 @@
       "city": null,
       "status": "Service Projects",
       "startDate": "2026-10-01",
-      "endDate": null,
-      "imageUrl": null,
+      "endDate": "2026-12-17",
+      "imageUrl": "https://spc.rotary.org/azureImages/1797854950484MzM3NDhiYTUtZjUzNC00NDVlLWEyMDEtYzY5MzY4YzU0NzJm0.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=6aac2cde-21a8-49a5-93c8-ecb9a19c85f3",
       "partnerTypes": [
         "Rotaract Club",
