@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T12:55:25.764Z",
+  "fetchedAt": "2026-12-22T12:38:45.766Z",
   "source": "https://spc.rotary.org/apiNew/Search",
   "countryCount": 47,
   "projectCount": 1131,
@@ -9,6 +9,21 @@
   ],
   "errors": [],
   "projects": [
+    {
+      "id": "a2ce83b4-b011-429f-a870-b6cd2ca6d8e2",
+      "title": "Listen to Life - Hearing Screening & Awareness",
+      "summary": "We provided free hearing screenings and raised hearing health awareness in Buluklu, Mersin.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "imageUrl": "https://spc.rotary.org/azureImages/1797931891229OWE1ZjlkYjQtMzJiZC00ODA2LTg3YzUtZDEyZTFhYWRkYmM40.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=a2ce83b4-b011-429f-a870-b6cd2ca6d8e2",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
     {
       "id": "fa77065f-c44c-48e5-b37d-b7111738c6b2",
       "title": "When Children Smile, the World Smiles 2",
@@ -21,6 +36,22 @@
       "imageUrl": "https://spc.rotary.org/azureImages/1797164008411NjhjM2QwY2ItODg5My00ZDY4LTlkMmUtMDNmMjhjOTllZjkx0.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=fa77065f-c44c-48e5-b37d-b7111738c6b2",
       "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "8079773f-b9aa-46c0-8d98-02354ba166e1",
+      "title": "Traditional New Year’s Pediatric Oncology Visit",
+      "summary": "Sharing New Year joy with children receiving cancer treatment across three cities and two countries.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "imageUrl": "https://spc.rotary.org/azureImages/1797873720174OWE1ZjlkYjQtMzJiZC00ODA2LTg3YzUtZDEyZTFhYWRkYmM40.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=8079773f-b9aa-46c0-8d98-02354ba166e1",
+      "partnerTypes": [
+        "Other",
         "Rotaract Club"
       ]
     },
@@ -120,6 +151,21 @@
         "Interact Club",
         "Rotaract Club",
         "Rotary Club"
+      ]
+    },
+    {
+      "id": "5f090147-7b0d-4c95-9f1c-e87a1dccc5b5",
+      "title": "Umut Spekrumu I",
+      "summary": "Addressing autism by incorporating it into educational curricula and providing in-kind assistance.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-11-21",
+      "endDate": "2026-11-21",
+      "imageUrl": "https://spc.rotary.org/azureImages/1797885442818NTUyNGIwZDYtNjI1NC00YWFmLTgyNjktYzQyYWQ4YzYyNzMz0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=5f090147-7b0d-4c95-9f1c-e87a1dccc5b5",
+      "partnerTypes": [
+        "Rotaract Club"
       ]
     },
     {
@@ -576,6 +622,22 @@
       "endDate": "2026-10-11",
       "imageUrl": "https://spc.rotary.org/azureImages/1793911307029NjMzNDc2MmQtOGJhMi00YjcwLWE2ZTUtODg1YWZiNzFjZTQ40.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=107de422-5d66-4ca5-bbe7-adcd4c1f616b",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "f1f52510-fa60-49e5-a8fa-479a67e1c7f2",
+      "title": "CARITAS/S.SIMONE-MENSA POVERI/BUONI PASTO DIC 2026",
+      "summary": "Soddisfare esigenze primarie di persone fragili/svantaggiate",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-10-10",
+      "endDate": null,
+      "imageUrl": null,
+      "spcUrl": "https://spc.rotary.org/project?guid=f1f52510-fa60-49e5-a8fa-479a67e1c7f2",
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
@@ -1568,22 +1630,6 @@
       "spcUrl": "https://spc.rotary.org/project?guid=e35e1a84-dfc6-49d2-9584-dbf7b4a50a02",
       "partnerTypes": [
         "Rotaract Club"
-      ]
-    },
-    {
-      "id": "f1f52510-fa60-49e5-a8fa-479a67e1c7f2",
-      "title": "CARITAS/S.SIMONE-MENSA POVERI/BUONI PASTO DIC 2026",
-      "summary": "Soddisfare esigenze primarie di persone fragili/svantaggiate",
-      "country": "Italy",
-      "city": null,
-      "status": "Service Activities",
-      "startDate": "2026-08-20",
-      "endDate": null,
-      "imageUrl": null,
-      "spcUrl": "https://spc.rotary.org/project?guid=f1f52510-fa60-49e5-a8fa-479a67e1c7f2",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
       ]
     },
     {
@@ -4304,21 +4350,6 @@
       ]
     },
     {
-      "id": "99bfea97-e62c-49fd-9291-98602c89b8e1",
-      "title": "Holiday Wishes with LÖSEV",
-      "summary": "With LÖSEV, we provide wish-list gifts so children welcome the new year with hope.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-12-27",
-      "endDate": "2025-12-27",
-      "imageUrl": "https://spc.rotary.org/azureImages/1766935667170YzZjMjc5NmEtZjZkMC00YWQ4LWIzOTctZWY4MGE2NjRkZTdj0.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=99bfea97-e62c-49fd-9291-98602c89b8e1",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
       "id": "8dd6b233-202f-4b75-a8d0-fea22ae5aa61",
       "title": "TEGV New Year Party: Spreading Joy Together",
       "summary": "Organized a New Year event with partner clubs to bring joy and hope to children.",
@@ -4760,21 +4791,6 @@
       "endDate": "2025-12-22",
       "imageUrl": "https://spc.rotary.org/azureImages/1778160007163ZWIyN2M5NWUtMzZjNC00YzAyLTg3OTAtY2U2YmEyZWM5MDc30.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=0ae06104-5af2-4a80-973a-d92d2251fb3e",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "ad757db9-ad65-4f82-a4d5-3bb60559fe0f",
-      "title": "Tandoğan Harmonies of Hope",
-      "summary": "An acoustic concert bringing hope, inclusion, and connection through music for individuals with auti",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-11-22",
-      "endDate": "2025-11-22",
-      "imageUrl": "https://spc.rotary.org/azureImages/1766936169801YzZjMjc5NmEtZjZkMC00YWQ4LWIzOTctZWY4MGE2NjRkZTdj0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=ad757db9-ad65-4f82-a4d5-3bb60559fe0f",
       "partnerTypes": [
         "Rotaract Club"
       ]
@@ -6920,21 +6936,6 @@
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
-      ]
-    },
-    {
-      "id": "52d08397-28cc-4a30-b807-65c7c6c9ed44",
-      "title": "'Colorful Pencil Cases, Bright Futures'",
-      "summary": "To contribute to the educational life of Şırnak Akçakuşak Primary School students, to give them mora",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-05-09",
-      "endDate": "2025-09-09",
-      "imageUrl": "https://spc.rotary.org/azureImages/1767095636855NTMwMzQ1MGEtNDBkZS00YTljLWE1ZGItMjQwNDMxMzc4YmRk0.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=52d08397-28cc-4a30-b807-65c7c6c9ed44",
-      "partnerTypes": [
-        "Rotaract Club"
       ]
     },
     {
