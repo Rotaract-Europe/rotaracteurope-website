@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-22T12:38:45.766Z",
+  "fetchedAt": "2026-12-23T12:15:48.134Z",
   "source": "https://spc.rotary.org/apiNew/Search",
   "countryCount": 47,
-  "projectCount": 1131,
+  "projectCount": 1132,
   "cappedCountries": [
     "Italy",
     "Turkey"
@@ -499,6 +499,22 @@
       ]
     },
     {
+      "id": "7e0a38a9-6ea5-4546-8c43-44196dfcef9a",
+      "title": "osteoporosi prevenzione e cura",
+      "summary": "osteoporosi un problema diffuso da non sottovalutare",
+      "country": "Italy",
+      "city": null,
+      "status": "Club Actions",
+      "startDate": "2026-10-18",
+      "endDate": "2026-10-18",
+      "imageUrl": "https://spc.rotary.org/azureImages/1793129370217NjU1NTU5MTYtNWNlZC00Y2VkLWJiM2ItNGM3MWRmYWZjODA10.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=7e0a38a9-6ea5-4546-8c43-44196dfcef9a",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
       "id": "959d9a1e-d332-4050-a5c8-58fa990b79d2",
       "title": "osteoporosi prevenzione e cura",
       "summary": "osteoporosi un problema diffuso da non sottovalutare",
@@ -582,6 +598,21 @@
       ]
     },
     {
+      "id": "7cbf8598-6409-490c-80d2-dca6abb4ee2a",
+      "title": "CULTURE BOX & FLAG EXCHANGE",
+      "summary": "Culture Box & Flag Exchange with Rotaract Club Belgrade Cukarica",
+      "country": "Serbia",
+      "city": null,
+      "status": "Club Actions",
+      "startDate": "2026-10-12",
+      "endDate": "2026-10-12",
+      "imageUrl": "https://spc.rotary.org/azureImages/1797995214198ZGVmNGM0YjQtYjlhMC00NDE3LTlhNTItOGJkZDZhZTM5NDdm0.png",
+      "spcUrl": "https://spc.rotary.org/project?guid=7cbf8598-6409-490c-80d2-dca6abb4ee2a",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
       "id": "6db8b7d0-2306-4a47-a9dc-88caffe7b338",
       "title": "Kalbe Dokunan Notalar-Huzurevi",
       "summary": "Yaşlılar ile müzik yapmak ve vakit geçirmek.",
@@ -592,6 +623,21 @@
       "endDate": "2026-10-12",
       "imageUrl": "https://spc.rotary.org/azureImages/1795726887719YmVmMmQ4YzgtMTQ0NC00YmNkLTg4MDktMTY4OGM0MTQxMjk00.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=6db8b7d0-2306-4a47-a9dc-88caffe7b338",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "a4f98501-3fdf-4449-afa9-04a57102cb70",
+      "title": "International Day of the Girl Child",
+      "summary": "International Day of the Girl Child Celebration With Rotaract Club Of Chennai and Menen",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-10-11",
+      "endDate": "2026-10-11",
+      "imageUrl": "https://spc.rotary.org/azureImages/1797997795036ZGVmNGM0YjQtYjlhMC00NDE3LTlhNTItOGJkZDZhZTM5NDdm0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=a4f98501-3fdf-4449-afa9-04a57102cb70",
       "partnerTypes": [
         "Rotaract Club"
       ]
@@ -1860,6 +1906,21 @@
       "endDate": "2026-07-30",
       "imageUrl": "https://spc.rotary.org/azureImages/1792428169137M2RiNzZiN2MtOWVjNi00MTExLWI1ZmUtNTI0NmRjZWZhNzgy0.jpg",
       "spcUrl": "https://spc.rotary.org/project?guid=2633707a-dbd1-4364-9d9d-a120d386b98c",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "33ca22fb-2e4e-42dd-b1d9-7a48660c0349",
+      "title": "World Friendship Day",
+      "summary": "World Friendship Day with Rotaract Club Of Kesrouan",
+      "country": "Turkey",
+      "city": null,
+      "status": "Club Actions",
+      "startDate": "2026-07-30",
+      "endDate": "2026-07-30",
+      "imageUrl": "https://spc.rotary.org/azureImages/1797997002351ZGVmNGM0YjQtYjlhMC00NDE3LTlhNTItOGJkZDZhZTM5NDdm0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=33ca22fb-2e4e-42dd-b1d9-7a48660c0349",
       "partnerTypes": [
         "Rotaract Club"
       ]
@@ -5122,22 +5183,6 @@
       ]
     },
     {
-      "id": "f15be25d-d66c-4759-b8a1-75695695fec5",
-      "title": "RYLA JUNIOR GRUPPO TERRE PADANE",
-      "summary": "Formazione alla leadership",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-11-03",
-      "endDate": "2026-04-12",
-      "imageUrl": "https://spc.rotary.org/azureImages/1773001868277NzI0YzVlNTYtNmVhOC00NDEwLTg0OWEtZGU3ZjdlZDBhODk00.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=f15be25d-d66c-4759-b8a1-75695695fec5",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
       "id": "92dcd42f-9c4d-4133-b846-dff904d4773d",
       "title": "“My Healthy Life Festival”",
       "summary": "The “My Healthy Life Festival”, held at MLD Primary School, was successful completed.",
@@ -5529,21 +5574,6 @@
       ]
     },
     {
-      "id": "4322dd8b-944f-4d84-9dce-3aad5a1befb1",
-      "title": "professional service award",
-      "summary": "We had the honor and pride of presenting a plaque to our esteemed MP from Adana, Ms. Müzeyyen Şevkin",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-13",
-      "endDate": "2025-10-13",
-      "imageUrl": "https://spc.rotary.org/azureImages/1767097761144NTMwMzQ1MGEtNDBkZS00YTljLWE1ZGItMjQwNDMxMzc4YmRk6.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=4322dd8b-944f-4d84-9dce-3aad5a1befb1",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
       "id": "6aa27b26-0d29-4acb-a6b9-ad2b6e71bf02",
       "title": "Women’s Labor Workshops",
       "summary": "A social impact project that empowers women by supporting handmade production and creating sustainab",
@@ -5748,21 +5778,6 @@
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
-      ]
-    },
-    {
-      "id": "45e62833-1f27-4636-8dff-5789cd102387",
-      "title": "A Book, A Smile",
-      "summary": "On October 1, 2025, as the Adana Çukurova Rotaract Club, we donated books to the Retirement Home Rec",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-01",
-      "endDate": "2025-10-01",
-      "imageUrl": "https://spc.rotary.org/azureImages/1767096749519NTMwMzQ1MGEtNDBkZS00YTljLWE1ZGItMjQwNDMxMzc4YmRk0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=45e62833-1f27-4636-8dff-5789cd102387",
-      "partnerTypes": [
-        "Rotaract Club"
       ]
     },
     {
