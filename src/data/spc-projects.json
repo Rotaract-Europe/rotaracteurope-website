@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T12:09:08.522Z",
+  "fetchedAt": "2026-12-26T11:39:15.175Z",
   "source": "https://spc.rotary.org/apiNew/Search",
   "countryCount": 47,
   "projectCount": 1132,
@@ -885,6 +885,22 @@
       ]
     },
     {
+      "id": "a9e2e56a-f544-4a6d-8675-ec4bd7581f32",
+      "title": "Lifeline Water",
+      "summary": "o help nature and local communities against summer forest fires in Türkiye, a water tanker was place",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-10-01",
+      "endDate": "2026-10-31",
+      "imageUrl": "https://spc.rotary.org/azureImages/1798284487325MjM4NWIwMWQtMTE0MC00YWY5LWE2ZTEtYjU3MTFlZmYwMzdk0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=a9e2e56a-f544-4a6d-8675-ec4bd7581f32",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
       "id": "d1234deb-ba21-4736-ab73-e4ca05059ec9",
       "title": "NEXT GEN MENTORING",
       "summary": "affiancare giovani professionisti, studenti, membri di aziende familiari o esponenti di nuove genera",
@@ -930,6 +946,22 @@
       "spcUrl": "https://spc.rotary.org/project?guid=a423c1bd-96a6-41df-b06e-e321c393bc9a",
       "partnerTypes": [
         "Interact Club",
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "0f9789f7-998f-4de4-b4ae-8223fbabf453",
+      "title": "School Painting Project:",
+      "summary": "Paint was purchased for a school in need, and the entire school was painted through the collaborativ",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-10-01",
+      "endDate": "2026-10-24",
+      "imageUrl": "https://spc.rotary.org/azureImages/1798282673903MjM4NWIwMWQtMTE0MC00YWY5LWE2ZTEtYjU3MTFlZmYwMzdk0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=0f9789f7-998f-4de4-b4ae-8223fbabf453",
+      "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
       ]
@@ -1827,6 +1859,22 @@
       "spcUrl": "https://spc.rotary.org/project?guid=4d58d4fa-d44a-47de-97b1-9fd199fcfd4e",
       "partnerTypes": [
         "Rotaract Club"
+      ]
+    },
+    {
+      "id": "b8f1358c-f773-479c-a9b0-71392a39e922",
+      "title": "Lifeline Water",
+      "summary": "To help nature and local communities against summer forest fires in Türkiye, a water tanker was plac",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-08-01",
+      "endDate": "2026-08-31",
+      "imageUrl": "https://spc.rotary.org/azureImages/1798283552077MjM4NWIwMWQtMTE0MC00YWY5LWE2ZTEtYjU3MTFlZmYwMzdk0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=b8f1358c-f773-479c-a9b0-71392a39e922",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
       ]
     },
     {
@@ -4597,36 +4645,6 @@
       ]
     },
     {
-      "id": "766d8e3a-e922-4d49-8b31-049004bce0d5",
-      "title": "EL ELE",
-      "summary": "We held a drama workshop for parents of kids who special needs.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-12-13",
-      "endDate": "2025-12-13",
-      "imageUrl": "https://spc.rotary.org/azureImages/1767104866788OWViNGQ1NmMtODhhNC00NzhiLTg1NGUtYTJiZjc5YTI5NDcz2.png",
-      "spcUrl": "https://spc.rotary.org/project?guid=766d8e3a-e922-4d49-8b31-049004bce0d5",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "2ea579e9-be33-4510-8a4f-8f9745c67a3b",
-      "title": "EL ELE #3",
-      "summary": "We held ceramics workshop with children who needs special needs with Ankara Kocatepe Rac.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-12-13",
-      "endDate": "2025-12-13",
-      "imageUrl": "https://spc.rotary.org/azureImages/1767105433324OWViNGQ1NmMtODhhNC00NzhiLTg1NGUtYTJiZjc5YTI5NDcz1.png",
-      "spcUrl": "https://spc.rotary.org/project?guid=2ea579e9-be33-4510-8a4f-8f9745c67a3b",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
       "id": "897a1fc7-cab5-436d-b90e-fdec08b04d5f",
       "title": "service Natale D Rotaract 2042",
       "summary": "impacchettamento regali per bambini meno fortunati del territorio",
@@ -5873,21 +5891,6 @@
       "endDate": "2025-09-28",
       "imageUrl": "https://spc.rotary.org/azureImages/1770316894404ZjA2YzM3ZjItNTZmYS00N2Y5LThjMDEtOGU5MTQ5YzE0OGUx0.png",
       "spcUrl": "https://spc.rotary.org/project?guid=01877620-0637-45f6-8f44-7179adc4866e",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "91d912b0-7e86-4896-9798-8bc2c7d3c650",
-      "title": "construction of a play park for children",
-      "summary": "Construction of a park at Yüreğir Municipality Yusuf Turgut Day Care Center",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-09-27",
-      "endDate": "2025-11-24",
-      "imageUrl": "https://spc.rotary.org/azureImages/1767100505414NTMwMzQ1MGEtNDBkZS00YTljLWE1ZGItMjQwNDMxMzc4YmRk1.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=91d912b0-7e86-4896-9798-8bc2c7d3c650",
       "partnerTypes": [
         "Rotaract Club"
       ]
