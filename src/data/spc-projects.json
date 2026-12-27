@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T11:39:15.175Z",
+  "fetchedAt": "2026-12-27T11:45:57.114Z",
   "source": "https://spc.rotary.org/apiNew/Search",
   "countryCount": 47,
   "projectCount": 1132,
@@ -732,6 +732,22 @@
       "endDate": "2026-11-14",
       "imageUrl": "https://spc.rotary.org/azureImages/1795013221518NjM5OTk4Y2MtMWY2Yi00ZThhLWE2YWQtMWFkN2VhMGRkZDEw0.jpg",
       "spcUrl": "https://spc.rotary.org/project?guid=032e5474-332f-4163-b922-a8227a616b73",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "9f04023b-3999-41cd-85ce-afe29de98e1b",
+      "title": "Bağdat Avenue October 29 Republic Day March",
+      "summary": "Bağdat Avenue October 29 Republic Day March",
+      "country": "Turkey",
+      "city": null,
+      "status": "Club Actions",
+      "startDate": "2026-10-07",
+      "endDate": "2026-10-29",
+      "imageUrl": "https://spc.rotary.org/azureImages/1798281491791MjM4NWIwMWQtMTE0MC00YWY5LWE2ZTEtYjU3MTFlZmYwMzdk0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=9f04023b-3999-41cd-85ce-afe29de98e1b",
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
@@ -6593,22 +6609,6 @@
       "spcUrl": "https://spc.rotary.org/project?guid=7155864a-93b7-4c0b-95da-c2da2c140b10",
       "partnerTypes": [
         "Rotaract Club"
-      ]
-    },
-    {
-      "id": "34c0c1ef-505d-49e9-8c49-6da0b4687b70",
-      "title": "'TOUCHING LIVES: MOTHER AND CHILD HEALTH'",
-      "summary": "Maternal and Child Health Panel",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-07-23",
-      "endDate": "2025-07-23",
-      "imageUrl": "https://spc.rotary.org/azureImages/1767354962230NTMwMzQ1MGEtNDBkZS00YTljLWE1ZGItMjQwNDMxMzc4YmRk1.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=34c0c1ef-505d-49e9-8c49-6da0b4687b70",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
       ]
     },
     {
