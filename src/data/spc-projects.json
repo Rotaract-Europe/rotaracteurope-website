@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T11:45:57.114Z",
+  "fetchedAt": "2026-12-28T14:10:32.859Z",
   "source": "https://spc.rotary.org/apiNew/Search",
   "countryCount": 47,
   "projectCount": 1132,
@@ -120,6 +120,23 @@
       ]
     },
     {
+      "id": "882e7aa9-81f6-46a5-becc-1e59b9837902",
+      "title": "ÇOCUK AKADEMİSİ AKRAN ZORBALIĞI PROJESİ",
+      "summary": "Çocuk Akademisi’nde akran zorbalığına karşı farkındalık ve bilinçlendirme eğitimi.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-11-24",
+      "endDate": "2026-11-24",
+      "imageUrl": "https://spc.rotary.org/azureImages/1798446712139ZDRlMjhlYzUtYTUwMS00NjlkLTgyNzYtNDY2NzIwMWUyMDU00.png",
+      "spcUrl": "https://spc.rotary.org/project?guid=882e7aa9-81f6-46a5-becc-1e59b9837902",
+      "partnerTypes": [
+        "RCC",
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
       "id": "83d31e85-430e-4b06-be59-a05d3fbce584",
       "title": "Handi'Chiens 2026",
       "summary": "Nous soutenons l'action portée par les Rotaracts de France en faveur des chiens d'assistance",
@@ -132,6 +149,23 @@
       "spcUrl": "https://spc.rotary.org/project?guid=83d31e85-430e-4b06-be59-a05d3fbce584",
       "partnerTypes": [
         "Other",
+        "Rotaract Club",
+        "Rotary Club"
+      ]
+    },
+    {
+      "id": "54a425ad-0c3b-4046-8764-a3fbed27ec63",
+      "title": "HAYALDEN İPLİĞE PROJESİ",
+      "summary": "Çocukların hayallerindeki kıyafetleri tasarlayarak yaratıcılıklarını geliştirmelerine destek olmak.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-11-24",
+      "endDate": "2026-11-24",
+      "imageUrl": "https://spc.rotary.org/azureImages/1798447932136ZDRlMjhlYzUtYTUwMS00NjlkLTgyNzYtNDY2NzIwMWUyMDU03.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=54a425ad-0c3b-4046-8764-a3fbed27ec63",
+      "partnerTypes": [
+        "RCC",
         "Rotaract Club",
         "Rotary Club"
       ]
@@ -321,6 +355,21 @@
       "endDate": "2026-11-07",
       "imageUrl": "https://spc.rotary.org/azureImages/1796293970712MGNjOWQ3OTAtZWFiMS00NWFjLWFiMTYtNDU3YzM1MWE4OWM20.jpg",
       "spcUrl": "https://spc.rotary.org/project?guid=e7dbc44f-9690-4276-85a8-36876df7df3c",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "2d86aec4-4791-4f22-9238-e223483f7511",
+      "title": "Rotaractors in the Field: Adding Color to Hope",
+      "summary": "As part of Leukemia Awareness Week, we came together with children at the LÖSEV Festival.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Projects",
+      "startDate": "2026-11-07",
+      "endDate": null,
+      "imageUrl": "https://spc.rotary.org/azureImages/1798444540616Nzc5ZmRjYWMtOTZkYS00ZDAyLThkOTMtZTBmZjExYzdjNzM11.jpg",
+      "spcUrl": "https://spc.rotary.org/project?guid=2d86aec4-4791-4f22-9238-e223483f7511",
       "partnerTypes": [
         "Rotaract Club"
       ]
@@ -1580,6 +1629,22 @@
       "spcUrl": "https://spc.rotary.org/project?guid=7e79b028-c60c-4d57-8734-6769415dfe5a",
       "partnerTypes": [
         "Rotaract Club"
+      ]
+    },
+    {
+      "id": "6c4140d8-3938-4480-b0bc-30104e9a3353",
+      "title": "World Peace Day Concert",
+      "summary": "World Peace Day Concert",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-09-01",
+      "endDate": "2026-09-01",
+      "imageUrl": "https://spc.rotary.org/azureImages/1798397467031NzRkOWM1MTctMTUzOS00MjljLWE4NWUtNzJmN2Y0Y2Q4N2Q40.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=6c4140d8-3938-4480-b0bc-30104e9a3353",
+      "partnerTypes": [
+        "Rotaract Club",
+        "Rotary Club"
       ]
     },
     {
@@ -3989,7 +4054,7 @@
       "summary": "Raccolta annuale di farmaci da banco per persone in difficoltà, tramite farmacie aderenti.",
       "country": "Italy",
       "city": null,
-      "status": "Club Actions",
+      "status": "Service Activities",
       "startDate": "2026-02-14",
       "endDate": "2026-02-14",
       "imageUrl": "https://spc.rotary.org/azureImages/1777035611518OWMyYzhmMzQtODJlMS00NDYwLTg1ZjktM2JlZGRmZGI5ZDdk0.jpg",
@@ -5004,7 +5069,7 @@
       "summary": "Raccolta di alimenti nei supermercati per aiutare persone bisognose tramite enti caritativi.",
       "country": "Italy",
       "city": null,
-      "status": "Club Actions",
+      "status": "Service Activities",
       "startDate": "2025-11-15",
       "endDate": "2025-11-15",
       "imageUrl": "https://spc.rotary.org/azureImages/1777036725896OWMyYzhmMzQtODJlMS00NDYwLTg1ZjktM2JlZGRmZGI5ZDdk0.jpg",
@@ -5058,21 +5123,6 @@
       "endDate": "2025-11-30",
       "imageUrl": "https://spc.rotary.org/azureImages/1779717409093YTM2MzhlYTItOTEwMi00N2I0LTk0NGYtN2JkYWFjNjIzNTZl0.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=560ed9bc-90ca-4af4-993e-f6d17fb34437",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "4a76003d-2b86-4beb-96a5-33081fea8fd2",
-      "title": "Stays Green: Ankara",
-      "summary": "Stays Green - Ankara: Wildfire prevention, 240kg pet food, recycling&forest care for sustainability.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-11-15",
-      "endDate": "2025-12-07",
-      "imageUrl": "https://spc.rotary.org/azureImages/1767530759923NDRjOWY5MjQtMDRmNi00YmNiLThmMTgtNmUxMDhlMDlmZGJk7.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=4a76003d-2b86-4beb-96a5-33081fea8fd2",
       "partnerTypes": [
         "Rotaract Club"
       ]
@@ -5487,38 +5537,6 @@
       ]
     },
     {
-      "id": "c9b78084-ed3d-45dd-8a34-c11fdf12d149",
-      "title": "What Is Mental Illness? What Are Its Effects on Ph",
-      "summary": "This is a project indirectly addressing chronic anxiety related to mental illnesses.",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-24",
-      "endDate": "2025-10-24",
-      "imageUrl": "https://spc.rotary.org/azureImages/1767357446433NTMwMzQ1MGEtNDBkZS00YTljLWE1ZGItMjQwNDMxMzc4YmRk0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=c9b78084-ed3d-45dd-8a34-c11fdf12d149",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "41df0f42-5607-4386-a156-c19329fe0218",
-      "title": "Early Diagnosis and Its Importance in Breast Cance",
-      "summary": "Disease Prevention and Treatment",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-22",
-      "endDate": "2025-10-22",
-      "imageUrl": "https://spc.rotary.org/azureImages/1767356913689NTMwMzQ1MGEtNDBkZS00YTljLWE1ZGItMjQwNDMxMzc4YmRk9.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=41df0f42-5607-4386-a156-c19329fe0218",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
       "id": "49124e7c-6e2d-4d0d-b3aa-89633b97628d",
       "title": "PETROFER Workplace Visit",
       "summary": "The Rotaract Clubs of Agora, Kordon and Izmir organized an industrial visit and training at PETROFER",
@@ -5795,22 +5813,6 @@
       "endDate": "2025-11-24",
       "imageUrl": "https://spc.rotary.org/azureImages/1771370577228ZjFhZDViMmYtZWRiYi00ZmIwLTlkYmEtMzZmN2IzN2Q4N2Jh0.png",
       "spcUrl": "https://spc.rotary.org/project?guid=23f98534-02c5-445a-a03c-9b8672ace0f8",
-      "partnerTypes": [
-        "Rotaract Club",
-        "Rotary Club"
-      ]
-    },
-    {
-      "id": "91903cb7-74c4-4ed1-8d85-ad70e8e5f789",
-      "title": "Not a Depleting World, but a Renewing One",
-      "summary": "Protecting and Supporting the Environment",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-10-02",
-      "endDate": "2025-10-02",
-      "imageUrl": "https://spc.rotary.org/azureImages/1767356026593NTMwMzQ1MGEtNDBkZS00YTljLWE1ZGItMjQwNDMxMzc4YmRk0.jpeg",
-      "spcUrl": "https://spc.rotary.org/project?guid=91903cb7-74c4-4ed1-8d85-ad70e8e5f789",
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
