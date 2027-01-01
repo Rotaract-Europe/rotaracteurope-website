@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T13:02:52.104Z",
+  "fetchedAt": "2027-01-01T13:37:30.598Z",
   "source": "https://spc.rotary.org/apiNew/Search",
   "countryCount": 47,
   "projectCount": 1132,
@@ -4321,21 +4321,6 @@
       ]
     },
     {
-      "id": "88988cc2-269f-4907-b102-dd3356e0421a",
-      "title": "L'Albero dei Ricordi",
-      "summary": "Attività ricreative in RSA",
-      "country": "Italy",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2026-02-21",
-      "endDate": "2026-02-21",
-      "imageUrl": "https://spc.rotary.org/azureImages/1773249480868YWNkNmRmYWEtZDM1OC00ZWZlLTk2Y2QtYTQ0YjkzMTY2YWEx0.jpg",
-      "spcUrl": "https://spc.rotary.org/project?guid=88988cc2-269f-4907-b102-dd3356e0421a",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
       "id": "d4406b06-8340-4e75-b23a-afae8d8aef7b",
       "title": "Entrepreneurship and Linkedin Workshop",
       "summary": "Workshop for entrepreneurial skills and how to make an attractive Linkedin profile.",
@@ -6832,6 +6817,26 @@
       "partnerTypes": [
         "Rotaract Club",
         "Rotary Club"
+      ]
+    },
+    {
+      "id": "a590d9e7-d182-40a7-8a96-59b76d41d019",
+      "title": "ROTARY PER LE FORZE DELL'ORDINE VIII EDIZ.25-26",
+      "summary": "Borse di Studio agli Orfani delle Forze dell'Ordine",
+      "country": "Italy",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2025-07-01",
+      "endDate": "2026-05-16",
+      "imageUrl": "https://spc.rotary.org/azureImages/1798725967669ZjA5ZGUyZTktZWI1OC00YzJmLWJhNjEtNTkxMWI1MzE1OWMw0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=a590d9e7-d182-40a7-8a96-59b76d41d019",
+      "partnerTypes": [
+        "Business",
+        "Government entity",
+        "Other",
+        "Rotaract Club",
+        "Rotary Club",
+        "Rotary district"
       ]
     },
     {
