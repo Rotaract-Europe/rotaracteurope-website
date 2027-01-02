@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T13:37:30.598Z",
+  "fetchedAt": "2027-01-02T12:09:19.938Z",
   "source": "https://spc.rotary.org/apiNew/Search",
   "countryCount": 47,
   "projectCount": 1132,
@@ -204,6 +204,21 @@
       "endDate": "2026-12-06",
       "imageUrl": "https://spc.rotary.org/azureImages/1798483865831NzRkOWM1MTctMTUzOS00MjljLWE4NWUtNzJmN2Y0Y2Q4N2Q41.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=93eebf13-2558-4dc9-be62-c786892e0541",
+      "partnerTypes": [
+        "Rotaract Club"
+      ]
+    },
+    {
+      "id": "4ea6e424-8307-4639-b8d1-805d275cde6e",
+      "title": "4x4: Sivas",
+      "summary": "The project aims to help middle school students by books, reading books, a series of presentations.",
+      "country": "Turkey",
+      "city": null,
+      "status": "Service Activities",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
+      "imageUrl": "https://spc.rotary.org/azureImages/1798839318900MzJmNWYzNWMtYWQ2Ny00NTllLTgxYjQtNGFhZDZmNmZkMTUw0.jpeg",
+      "spcUrl": "https://spc.rotary.org/project?guid=4ea6e424-8307-4639-b8d1-805d275cde6e",
       "partnerTypes": [
         "Rotaract Club"
       ]
@@ -1256,7 +1271,7 @@
       "status": "Service Projects",
       "startDate": "2026-10-01",
       "endDate": "2026-12-17",
-      "imageUrl": "https://spc.rotary.org/azureImages/1797854950484MzM3NDhiYTUtZjUzNC00NDVlLWEyMDEtYzY5MzY4YzU0NzJm0.jpeg",
+      "imageUrl": "https://spc.rotary.org/azureImages/1798879341226MzM3NDhiYTUtZjUzNC00NDVlLWEyMDEtYzY5MzY4YzU0NzJm0.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=6aac2cde-21a8-49a5-93c8-ecb9a19c85f3",
       "partnerTypes": [
         "Rotaract Club",
@@ -6372,21 +6387,6 @@
       "endDate": "2026-01-20",
       "imageUrl": "https://spc.rotary.org/azureImages/1773137252597NTNiYmU0MmYtZTYwMy00MzMwLWIwZGEtNmQ2OWIzYzVlNjEx0.jpeg",
       "spcUrl": "https://spc.rotary.org/project?guid=ef73890d-feab-43d2-9e73-568b8d9818bc",
-      "partnerTypes": [
-        "Rotaract Club"
-      ]
-    },
-    {
-      "id": "cd09d9d9-b2d8-492c-a1e3-230e5b78e405",
-      "title": "Panel Discussion of Wars and Conflict",
-      "summary": "International Panel Discussion about Wars and Conflict",
-      "country": "Turkey",
-      "city": null,
-      "status": "Club Actions",
-      "startDate": "2025-09-02",
-      "endDate": "2025-09-02",
-      "imageUrl": "https://spc.rotary.org/azureImages/1771366894767ZjFhZDViMmYtZWRiYi00ZmIwLTlkYmEtMzZmN2IzN2Q4N2Jh0.png",
-      "spcUrl": "https://spc.rotary.org/project?guid=cd09d9d9-b2d8-492c-a1e3-230e5b78e405",
       "partnerTypes": [
         "Rotaract Club"
       ]
